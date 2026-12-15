@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier sizing kit</title>
+<meta name="claude:search" content="A metric-first fashion design toolkit organised by style number: size charts and body measurement sheet, fabric math, reference, colour board with an image colour picker, CMYK values and bilingual care labels, pattern grading and construction reference, a production tab with flat sketch spec sheet, sample check, shrinkage, costing, size ratio orders, marker estimate, calendar and defect log, proportion rules, a Korean factory glossary, true-size trims with a trim library, and backup, CSV and print-ready exports. Black and white editorial look with a carmine accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f1f1f1);--mut:light-dark(#5e5e5e,#a8a8a8);--line:light-dark(#e2e2e2,#2f2f2f);--pan:light-dark(#f5f5f2,#1b1b1b);--y:light-dark(#ffd23f,#f0c22e);--yl:light-dark(#fff3c4,#3a3216);--r:light-dark(#d62718,#ff5a47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+small,.mut{color:var(--mut)}
+input,select{font:inherit;font-size:16px;height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+label{display:block;font-size:14px;font-weight:500;margin-bottom:4px}
+button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>try{const t=(JSON.parse(localStorage.getItem('atelier-kit-v1'))||{}).theme;if(t==="light"||t==="dark")document.documentElement.style.colorScheme=t}catch(e){}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--y);color:#141414;padding-bottom:0}
+header h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+header p{margin:8px 0 20px;max-width:60ch;color:#3a3a3a}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px 10px 0 0;color:#141414;text-decoration:none;font-weight:700}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+[hidden]{display:none!important}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{background:var(--pan);border-radius:14px;padding:20px}
+.card h3{font-size:20px;margin-bottom:12px}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));margin-bottom:12px}
+.out{font-size:15px}
+.out b{font-size:22px;font-weight:800}
+.big{font-size:clamp(34px,6vw,52px);font-weight:800;line-height:1.05}
+.sec h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:6px}
+.sec>.wrap>p{margin:0 0 20px;max-width:65ch;color:var(--mut)}
+.seg{display:inline-flex;background:var(--pan);border-radius:10px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:8px;background:none;color:var(--ink);font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink)}
+.chips button:hover{border-color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:14px;color:var(--mut);font-weight:500}
+tr.hit td{background:var(--yl)}
+tr.hit td:first-child{box-shadow:inset 4px 0 var(--r)}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+.warn{color:var(--r);font-weight:600;font-size:15px}
+</style>
+<header class="band">
+ <div class="wrap">
+  <h1>Atelier sizing kit</h1>
+  <p>Metric-first conversions, size equivalents, fabric math, pattern rules and garment proportions, in one place. Inputs are remembered in this browser.</p>
+  <div id="stBar" style="display:grid;gap:10px 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));align-items:end;margin:0 0 18px;max-width:980px">
+   <div><label for="stSel">Style</label><select id="stSel"></select></div>
+   <div><label for="stNo">Style no.</label><input id="stNo"></div>
+   <div><label for="stNm">Name</label><input id="stNm"></div>
+   <div><label for="stSe">Season</label><input id="stSe" placeholder="27SS"></div>
+   <div style="display:flex;gap:6px;flex-wrap:wrap;grid-column:1/-1"><button class="btn" id="stNew">New</button><button class="btn" id="stDup">Duplicate</button><button class="btn" id="stDel" aria-label="Delete style">Delete</button></div>
+  </div>
+  <p class="warn" id="stMsg" hidden></p>
+  <div style="display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;margin:0 0 20px">
+  <button id="inTog" aria-pressed="false" style="min-height:40px;padding:0 16px;margin:0;border:1px solid var(--hair);border-radius:0;background:none;color:var(--ink);font-weight:500">Show inches too</button>
+  </div>
+  <nav id="nav">
+   <a href="#convert">cm ↔ inch</a><a href="#sizes">Size charts</a><a href="#fabric">Fabric</a><a href="#colour">Colour</a><a href="#pattern">Pattern &amp; grading</a><a href="#production">Production</a><a href="#proportions">Proportions</a><a href="#terms">Factory terms</a><a href="#truesize">True size</a>
+  </nav>
+ </div>
+</header>
+
+<style>
+#tape{display:block;width:100%;height:130px;margin:8px 0 18px}
+.conv{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end}
+.conv .sw{font-size:28px;padding-bottom:4px;color:var(--mut)}
+.conv input{height:64px;font-size:28px;font-weight:700}
+@media(max-width:600px){.conv{grid-template-columns:minmax(0,1fr)}.conv .sw{display:none}}
+</style>
+<section id="convert" class="band sec">
+ <div class="wrap">
+  <h2>cm ↔ inch</h2>
+  <p>Enter centimetres to get inches for overseas specs, or paste an inch value (tailor fractions like <code>10 3/8</code> work) to get it back in cm.</p>
+  <div class="conv">
+   <div><label for="cm">Centimetres</label><input id="cm" data-k="cm" inputmode="decimal" value="25"></div>
+   <div class="sw">⇄</div>
+   <div><label for="inch">Inches</label><input id="inch" inputmode="text"></div>
+  </div>
+  <svg id="tape" role="img" aria-label="Tape measure showing the value in cm and inches"></svg>
+  <div class="grid">
+   <div class="card">
+    <h3>Tailor fraction</h3>
+    <div class="row"><div><label for="den">Round to</label><select id="den" data-k="den"><option value="4">1/4″</option><option value="8" selected>1/8″</option><option value="16">1/16″</option></select></div></div>
+    <div class="big" id="fracOut"></div>
+    <div class="out mut" id="fracErr"></div>
+   </div>
+   <div class="card">
+    <h3>Common metric increments</h3>
+    <div class="chips" id="chips"></div>
+    <p class="note">Tap one to load it into the converter.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="sizes" class="band sec" hidden>
+ <div class="wrap">
+  <h2>International size equivalents</h2>
+  <p>Typical body measurements in cm. Brands vary, so treat this as a starting point and check each brand's own chart.</p>
+  <div class="row" style="align-items:end">
+   <div><div class="seg" id="szSeg"><button data-g="w">Womenswear</button><button data-g="m">Menswear</button></div></div>
+   <div><label for="find" id="findL">Find by bust (cm)</label><input id="find" data-k="find" inputmode="decimal" value="88"></div>
+  </div>
+  <div class="scroll"><table class="stack" id="szT"></table></div>
+  <p class="note" id="szNote"></p>
+   <div class="card" style="margin-top:28px" id="bmIn">
+   <h3>Body measurement sheet</h3>
+   <p class="mut" style="margin-top:0;max-width:65ch">Record your fit models' measurements, or reference figures from your own sources. For scale, the 8th Size Korea survey (2020–21) found an average height of 159.6 cm for women and 172.5 cm for men.</p>
+   <div class="row" style="max-width:560px"><div><label for="bm0">Model 1</label><input id="bm0" data-bm="0"></div><div><label for="bm1">Model 2</label><input id="bm1" data-bm="1"></div><div><label for="bm2">Model 3</label><input id="bm2" data-bm="2"></div></div>
+   <div class="scroll"><table id="bmT"></table></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="bmCopy">Copy sheet</button><button class="btn" id="bmClear">Clear values</button></div>
+  </div>
+</div>
+</section>
+
+<style>
+.wbar{position:relative;height:14px;border-radius:7px;display:flex;overflow:hidden;margin:14px 0 6px}
+.wbar span{flex:1}
+.wmark{position:absolute;top:-4px;width:4px;height:22px;background:var(--ink);border-radius:2px}
+.wl{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+</style>
+<section id="fabric" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Fabric math</h2>
+  <p>Length, weight and width conversions, plus a consumption estimate for a production run.</p>
+  <div class="grid">
+   <div class="card">
+    <h3>Length</h3>
+    <div class="row"><div><label for="fm">Metres</label><input id="fm" data-k="fm" inputmode="decimal" value="10"></div><div><label for="fy">Yards</label><input id="fy" inputmode="decimal"></div></div>
+    <p class="note">1 yd = 0.9144 m · 1 m = 1.0936 yd</p>
+   </div>
+   <div class="card">
+    <h3>Weight</h3>
+    <div class="row"><div><label for="fg">GSM (g/m²)</label><input id="fg" data-k="fg" inputmode="decimal" value="180"></div><div><label for="fo">oz/yd²</label><input id="fo" inputmode="decimal"></div></div>
+    <div id="wbar"></div>
+   </div>
+   <div class="card">
+    <h3>Width</h3>
+    <div class="row"><div><label for="wc">cm</label><input id="wc" data-k="wc" inputmode="decimal" value="150"></div><div><label for="wi">inches</label><input id="wi" inputmode="decimal"></div></div>
+    <div class="chips" id="wchips"></div>
+   </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+   <h3>Consumption estimate</h3>
+   <div class="row">
+    <div><label for="cu">Units</label><input id="cu" data-k="cu" inputmode="numeric" value="120"></div>
+    <div><label for="cc">Metres per unit</label><input id="cc" data-k="cc" inputmode="decimal" value="1.6"></div>
+    <div><label for="cs">Shrinkage %</label><input id="cs" data-k="cs" inputmode="decimal" value="3"></div>
+    <div><label for="cw">Cutting waste %</label><input id="cw" data-k="cw" inputmode="decimal" value="5"></div>
+    <div><label for="cp">Price per metre</label><input id="cp" data-k="cp" inputmode="decimal" value="8500"></div>
+   </div>
+   <div class="grid out" id="consOut"></div>
+  </div>
+   <div class="card" style="margin-top:28px">
+   <h3>Fabric reference</h3>
+   <div class="row" style="align-items:end"><div><div class="seg" id="frSeg"><button data-v="Woven">Woven</button><button data-v="Knit">Knit</button></div></div><div><label for="frq">Search</label><input id="frq" placeholder="e.g. 트윌, shirt, coat"></div></div>
+   <div class="scroll"><table class="stack" id="frT"></table></div>
+   <p class="note">Typical ranges (about); every mill differs. Tap a weight to load it into the GSM converter above.</p>
+  </div>
+  <div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">
+   <div class="card" id="clIn">
+    <h3>Care label</h3>
+    <div class="seg" id="clM" style="margin-bottom:12px"><button data-m="ks">Korea (KS K 0021)</button><button data-m="iso">Export (ISO 3758)</button></div>
+    <p class="note" id="clMN" style="margin-top:0"></p>
+    <label>Composition</label>
+    <div id="clF"></div>
+    <button class="btn" id="clAdd" style="margin:4px 0 14px">+ Add fibre</button>
+    <div class="row">
+     <div><label for="clw">Washing</label><select id="clw"></select></div>
+     <div><label for="clb">Bleach</label><select id="clb"></select></div>
+     <div><label for="cld">Drying</label><select id="cld"></select></div>
+     <div><label for="cli">Ironing</label><select id="cli"></select></div>
+     <div><label for="clc">Dry cleaning</label><select id="clc"></select></div>
+    </div>
+    <div class="ckl" id="clX" style="margin-bottom:10px"></div>
+    <div class="row">
+     <div><label for="clo">Made in</label><input id="clo"></div>
+     <div><label for="clok">제조국</label><input id="clok"></div>
+     <div><label for="clsz">Size · 치수</label><input id="clsz"></div>
+     <div><label for="cldt">Production date · 제조연월</label><input id="cldt" placeholder="2026.12"></div>
+    </div>
+    <div class="row" id="clReq">
+     <div><label for="clmk">제조자명 / 수입자명</label><input id="clmk"></div>
+     <div><label for="clad">주소</label><input id="clad"></div>
+     <div><label for="clph">전화번호</label><input id="clph"></div>
+    </div>
+    <div id="clOut"></div>
+    <button class="btn" id="clCopy" style="margin-top:12px">Copy label text</button>
+   </div>
+  </div>
+</div>
+</section>
+
+<section id="colour" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Colour</h2>
+  <p>Pick colours from an image, then keep the season's palette with HEX, RGB, CMYK and your Pantone or lab dip codes.</p>
+<style>
+#cpWrap{position:relative;display:inline-block;max-width:100%;touch-action:none;line-height:0}
+#cpC{max-width:100%;height:auto;display:block}
+.cpm{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #111,0 2px 6px rgba(0,0,0,.35);cursor:grab;touch-action:none}
+.cpm:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.cpm b{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font:600 12px/1 Jost,sans-serif;background:#111;color:#fff;padding:3px 6px}
+.cps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;margin-top:14px}
+.cps>div{border:1px solid var(--hair)}
+.cps .sw{height:52px}
+.cps .tx{padding:8px 10px;font-size:14px;line-height:1.5}
+</style>
+  <div class="card" id="cpIn">
+   <h3>Pick colours from an image</h3>
+   <p class="mut" style="margin-top:0;max-width:65ch">Upload a photo, swatch or mood image. The main colours are found automatically; drag any point to sample a different spot.</p>
+   <div class="row" style="align-items:end;max-width:640px">
+    <div><label class="btn" style="display:inline-flex;align-items:center;cursor:pointer;margin:0;font-size:16px;color:var(--ink)">Upload image<input type="file" id="cpF" accept="image/*" hidden></label></div>
+    <div><label for="cpN">Number of colours</label><select id="cpN"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option></select></div>
+    <div><button class="btn" id="cpAll" disabled>Add all to board</button></div>
+   </div>
+   <div id="cpWrap" hidden><canvas id="cpC"></canvas></div>
+   <div class="cps" id="cpS"></div>
+   <p class="note">CMYK is a simple conversion from RGB for reference. Printed colour depends on the printer's profile and the material, so confirm with a lab dip or a physical swatch book.</p>
+  </div>
+  <div style="margin-top:28px">
+   <div class="card">
+    <h3>Colour board</h3>
+    <div id="cbBoard" style="display:flex;flex-wrap:wrap;gap:0;margin-bottom:14px"></div>
+    <div id="cbList"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="cbAdd">+ Add colour</button><button class="btn" id="cbCopy">Copy list</button></div>
+    <p class="note" id="cbNote"></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+
+<section id="pattern" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Pattern &amp; grading</h2>
+  <p>Body measurement plus ease gives the finished garment; grade rules spread one base size across the run.</p>
+  <div class="grid">
+   <div class="card">
+    <h3>Ease</h3>
+    <div class="seg" id="easeSeg" style="margin-bottom:14px"></div>
+    <div class="scroll"><table id="easeT"></table></div>
+    <p class="note">Ease values are common starting points for woven tops and dresses; knits often use zero or negative ease.</p>
+   </div>
+   <div class="card">
+    <h3>Seam allowance → cut size</h3>
+    <div class="row">
+     <div><label for="nw">Net width (cm)</label><input id="nw" data-k="nw" inputmode="decimal" value="24"></div>
+     <div><label for="nl">Net length (cm)</label><input id="nl" data-k="nl" inputmode="decimal" value="60"></div>
+    </div>
+    <div class="row">
+     <div><label for="ss">Side SA</label><input id="ss" data-k="ss" inputmode="decimal" value="1"></div>
+     <div><label for="st">Top SA</label><input id="st" data-k="st" inputmode="decimal" value="1"></div>
+     <div><label for="sh">Hem</label><input id="sh" data-k="sh" inputmode="decimal" value="3"></div>
+    </div>
+    <div class="out" id="saOut"></div>
+    <table id="saRef" style="margin-top:12px"></table>
+   </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+   <h3>Grade table</h3>
+   <div class="row" style="max-width:420px"><div><label for="gb">Base size</label><select id="gb" data-k="gb"></select></div></div>
+   <div class="scroll"><table id="grIn"></table></div>
+   <h3 style="margin:20px 0 8px">Graded measurements (cm)</h3>
+   <div class="scroll"><table id="grOut"></table></div>
+   <p class="note">Edit any name, base value or step per size. Defaults are a typical womenswear rule.</p>
+  </div>
+   <div class="card" style="margin-top:28px">
+   <h3>Construction reference</h3>
+   <div class="seg" id="crSeg" style="margin-bottom:14px"><button data-v="seam">Seams</button><button data-v="hem">Hems</button><button data-v="pocket">Pockets</button></div>
+   <div id="crG" style="display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))"></div>
+   <p class="note">Seams and hems are drawn in cross-section (fabric in black, stitching in red); pockets from the front.</p>
+  </div>
+</div>
+</section>
+
+<style>
+.lrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 9em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.lbar{height:16px;position:relative;background:var(--pan);border-radius:4px}
+.lbar i{position:absolute;inset-block:0;left:0;background:var(--ink);border-radius:4px 0 0 4px}
+.lbar u{position:absolute;inset-block:0;background:var(--y)}
+.lrow span:last-child{font-variant-numeric:tabular-nums;font-size:15px}
+@media(max-width:600px){.lrow{grid-template-columns:minmax(0,1fr) auto}.lrow .lbar{grid-column:1/-1;order:3}}
+#sk{display:block;width:100%;height:300px}
+</style>
+<section id="proportions" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Proportions &amp; design rules</h2>
+  <p>Lengths scale with the body you enter; necklines and collars are typical finished measurements. All are rules of thumb to start a draft, not fixed standards.</p>
+  <div class="row" style="max-width:640px">
+   <div><label for="ht">Height (cm)</label><input id="ht" data-k="ht" inputmode="decimal" value="163"></div>
+   <div><label for="arm">Arm length (cm)</label><input id="arm" data-k="arm" inputmode="decimal" value="57"></div>
+   <div><label for="ins">Inseam to floor (cm)</label><input id="ins" data-k="ins" inputmode="decimal" value="74"></div>
+  </div>
+  <div class="seg" id="pSeg" style="margin:4px 0 20px"></div>
+  <div id="pBody"></div>
+  <p class="note">Solid line shows the shortest typical length, the red segment the usual range.</p>
+  <div class="grid" id="skirtTools" style="margin-top:20px">
+   <div class="card">
+    <h3>Hem width &amp; flare</h3>
+    <div class="row">
+     <div><label for="kw">Waist (cm)</label><input id="kw" data-k="kw" inputmode="decimal" value="68"></div>
+     <div><label for="kh">Hip (cm)</label><input id="kh" data-k="kh" inputmode="decimal" value="94"></div>
+     <div><label for="kl">Length (cm)</label><input id="kl" data-k="kl" inputmode="decimal" value="60"></div>
+    </div>
+    <div class="row">
+     <div><label for="sil">Silhouette</label><select id="sil" data-k="sil"></select></div>
+     <div><label for="ratio">Waist : hem  1 :</label><input id="ratio" data-k="ratio" inputmode="decimal" value="1.8"></div>
+    </div>
+    <svg id="sk" role="img" aria-label="Front view of the skirt shape"></svg>
+    <div class="out" id="skOut"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="terms" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Factory terms</h2>
+  <p>English, standard Korean and the workroom words (mostly Japanese-derived) you hear on the factory floor. Usage varies between factories and regions, so confirm with your own team.</p>
+  <div class="row" style="align-items:end">
+   <div><label for="gq">Search in any language</label><input id="gq" data-k="gq" placeholder="e.g. 시접, collar, 와다리"></div>
+  </div>
+  <div class="seg" id="gSeg" style="margin:4px 0 16px"></div>
+  <div class="scroll"><table class="stack" id="gT"></table></div>
+  <p class="note" id="gN"></p>
+ </div>
+</section>
+
+<style>
+input[type=checkbox]{width:22px;height:22px;vertical-align:middle;accent-color:var(--r)}
+.ok{color:var(--mut)}.bad{color:var(--r);font-weight:600}
+.cbar{display:flex;height:18px;margin:14px 0 8px}
+.cbar span{height:100%}
+.ckl{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:15px}
+.ckl label{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;min-height:44px;margin:0}
+</style>
+<section id="production" class="band sec" hidden>
+ <div class="wrap">
+  <h2>Production</h2>
+  <p>Spec sheet, sample checking, shrinkage and costing for one style at a time. All values in cm unless noted.</p>
+  <div class="card">
+   <h3>Spec sheet</h3>
+   <div class="row" style="align-items:end">
+    <div><label for="spT">Garment</label><select id="spT"></select></div>
+    <div><label for="spB">Base size</label><select id="spB"></select></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="spCopy">Copy table</button><button class="btn" id="spAdd">+ Add point</button><button class="btn" id="spReset">Reset</button></div>
+   </div>
+   <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));align-items:start;margin-bottom:16px">
+    <div id="flat" style="max-width:300px"></div>
+    <div>
+     <h3 style="font-size:16px;margin:0 0 6px">Fill a length from the proportion rules</h3>
+     <p class="mut" style="margin:0 0 8px;font-size:14px">Uses the height, arm length and inseam set on the Proportions tab.</p>
+     <div class="row"><div><label for="lrR">Rule</label><select id="lrR"></select></div><div><label for="lrT">Apply to</label><select id="lrT"></select></div></div>
+     <button class="btn" id="lrGo">Apply to base size</button> <span class="mut" id="lrOut" style="font-size:14px"></span>
+    </div>
+   </div>
+   <div class="scroll"><table id="spTab"></table></div>
+   <p class="note">Edit names, base size, grade and tolerance; other sizes grade automatically. ½ means a half (flat) measurement. Copy pastes into Excel or a 작업지시서 as a table. Defaults are typical womenswear values.</p>
+  </div>
+  <div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">
+   <div class="card">
+    <h3>Sample check</h3>
+    <div class="seg" id="ckSeg" style="margin-bottom:8px"></div>
+    <div class="scroll"><table id="ckTab"></table></div>
+    <p class="out" id="ckSum"></p>
+   </div>
+   <div class="card" id="shIn">
+    <h3>Shrinkage adjustment</h3>
+    <p class="mut" style="margin-top:0">Mark a square on the fabric, wash it, then measure again.</p>
+    <div class="row">
+     <div><label for="shM">Marked (cm)</label><input id="shM" data-k="shM" inputmode="decimal" value="50"></div>
+     <div><label for="shL">After wash, length</label><input id="shL" data-k="shL" inputmode="decimal" value="48.5"></div>
+     <div><label for="shW">After wash, width</label><input id="shW" data-k="shW" inputmode="decimal" value="49.5"></div>
+    </div>
+    <div class="grid out" id="shPct" style="gap:12px"></div>
+    <div class="scroll"><table id="shTab"></table></div>
+    <p class="note">Pattern = finished ÷ (1 − shrinkage), for the size picked in Sample check.</p>
+   </div>
+  </div>
+  <div class="card" id="coIn" style="margin-top:28px">
+   <h3>Costing</h3>
+   <div class="row">
+    <div><label for="cur">Currency</label><select id="cur" data-k="cur"><option>₩</option><option>$</option><option>€</option><option>¥</option></select></div>
+    <div><label for="fabN">Fabric</label><input id="fabN" data-k="fabN" placeholder="e.g. Twill 트윌"></div>
+    <div><label for="cn">Fabric, m per unit</label><input id="cn" data-k="cn" inputmode="decimal" value="1.6"></div>
+    <div><label for="fp">Fabric price per m</label><input id="fp" data-k="fp" inputmode="decimal" value="8500"></div>
+    <div><label for="tr">Trims</label><input id="tr" data-k="tr" inputmode="decimal" value="3000"></div>
+    <div><label for="cmt">CMT (sewing)</label><input id="cmt" data-k="cmt" inputmode="decimal" value="12000"></div>
+    <div><label for="wf">Wash &amp; finishing</label><input id="wf" data-k="wf" inputmode="decimal" value="2000"></div>
+    <div><label for="pk">Packaging &amp; labels</label><input id="pk" data-k="pk" inputmode="decimal" value="800"></div>
+    <div><label for="lg">Logistics &amp; duty %</label><input id="lg" data-k="lg" inputmode="decimal" value="5"></div>
+   </div>
+   <div class="row" style="align-items:end">
+    <div><label>Pricing</label><div class="seg" id="coSeg"><button data-v="x">Markup ×</button><button data-v="m">Target margin %</button></div></div>
+    <div><label for="mk" id="mkL">Markup ×</label><input id="mk" data-k="mk" inputmode="decimal" value="3.5"></div>
+    <div><label class="ckl" style="font-size:15px"><span style="display:flex;align-items:center;gap:8px;min-height:44px"><input type="checkbox" id="vat" data-k="vat" checked> Add 10% VAT</span></label></div>
+   </div>
+   <div id="coBar"></div>
+   <div class="grid out" id="coOut" style="gap:12px"></div>
+   <p class="note">Sample figures; replace with your own quotes.</p>
+  </div>
+   <div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))">
+   <div class="card" id="orIn">
+    <h3>Size ratio &amp; order</h3>
+    <div class="row"><div><label for="orQ">Total units</label><input id="orQ" inputmode="numeric"></div><div><label for="orC">요척, base size (m)</label><input id="orC" inputmode="decimal"></div><div><label for="orG">요척 change per size %</label><input id="orG" inputmode="decimal"></div><div><label for="orW">Waste %</label><input id="orW" inputmode="decimal"></div></div>
+    <div class="scroll"><table id="orT"></table></div>
+    <p class="out" id="orSum"></p>
+   </div>
+   <div class="card" id="mkIn">
+    <h3>Marker &amp; yardage estimate</h3>
+    <div class="row"><div><label for="mkW">Fabric width (cm)</label><input id="mkW" inputmode="decimal"></div><div><label for="mkE">Marker efficiency %</label><input id="mkE" inputmode="decimal"></div></div>
+    <div class="scroll"><table id="mkT"></table></div>
+    <button class="btn" id="mkAdd" style="margin-top:8px">+ Add piece</button>
+    <div class="grid out" id="mkOut" style="gap:12px;margin-top:12px"></div>
+    <p class="note">Rough estimate from piece rectangles; a real marker from your CAD or cutting room is more accurate. Sample pieces for a tee.</p>
+   </div>
+  </div>
+  <div class="card" id="rlIn" style="margin-top:28px">
+   <h3>Trim roll calculator</h3>
+   <p class="mut" style="margin-top:0;max-width:65ch">For elastic, cord, drawstrings, tape and other trims sold by the roll.</p>
+   <div class="row" style="align-items:end;max-width:720px">
+    <div><label for="rlU">Units to produce</label><input id="rlU" inputmode="numeric"></div>
+    <div><label class="ckl" style="font-size:15px"><span style="display:flex;align-items:center;gap:8px;min-height:44px"><input type="checkbox" id="rlX"> Add allowance</span></label></div>
+    <div><label for="rlP">Allowance %</label><input id="rlP" inputmode="decimal"></div>
+    <div><button class="btn" id="rlSync">Use order total</button></div>
+   </div>
+   <div class="scroll"><table id="rlT"></table></div>
+   <button class="btn" id="rlAdd" style="margin-top:8px">+ Add trim</button>
+   <p class="note">Garments per roll counts whole pieces only, so leftover ends on each roll are not used. Sample trims; replace with your own.</p>
+  </div>
+  <div class="card" id="caIn" style="margin-top:28px">
+   <h3>Production calendar</h3>
+   <div class="row" style="max-width:420px"><div><label for="caD">Delivery date (납기)</label><input id="caD" type="date"></div></div>
+   <div class="scroll"><table id="caT"></table></div>
+   <p class="note">Counted back from the delivery date. Edit the days per step; steps that should already have started show in red.</p>
+  </div>
+  <div class="card" id="dlIn" style="margin-top:28px">
+   <h3>Defect log</h3>
+   <div class="row" style="align-items:end"><div><label for="dlN">Units inspected</label><input id="dlN" inputmode="numeric"></div><div><button class="btn" id="dlAdd">+ Add defect</button></div></div>
+   <div class="grid out" id="dlSum" style="gap:12px;margin-bottom:12px"></div>
+   <div class="scroll"><table id="dlT"></table></div>
+   <p class="note">Photos are shrunk and kept in this browser only; export a backup to keep them safe.</p>
+  </div>
+</div>
+</section>
+
+<style>
+.btn{min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--hair);background:none;color:var(--ink);font-weight:500}
+.btn:hover{border-color:var(--ink)}
+#cal summary{cursor:pointer;font-weight:500;font-size:20px;min-height:44px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#calSt{font-size:14px;font-weight:500;padding:2px 10px;border:1px solid currentColor}
+.calbox{display:grid;place-items:center;padding:16px 0;overflow:hidden}
+#card{border:1.5px solid var(--ink);position:relative;display:grid;place-items:center}
+.stage{display:grid;place-items:center;min-height:200px;padding:20px;background:var(--pan);overflow:auto}
+.run{display:flex;flex-wrap:wrap;gap:22px 26px;align-items:flex-end}
+.run figure{margin:0;display:grid;justify-items:center;gap:6px;font-size:13px;color:var(--mut)}
+.run figure.on{color:var(--r);font-weight:600}
+input[type=range]{border:0;padding:0;accent-color:var(--r)}
+</style>
+<section id="truesize" class="band sec" hidden>
+ <div class="wrap">
+  <h2>True size</h2>
+  <p>Buttons, eyelets, snaps, rivets, zippers, cords and stitches drawn at their real size, so you can hold a sample against the screen. Calibrate once on each device and keep the browser zoom at 100%.</p>
+  <details class="card" id="cal">
+   <summary>Calibrate this screen <span id="calSt"></span></summary>
+   <p class="mut" style="max-width:62ch">Hold any bank or ID card (standard 85.6 × 54 mm) flat against the screen and adjust until the outline matches its edges. No card? Lay a ruler on the 5 cm line instead.</p>
+   <div class="calbox"><div id="card"></div></div>
+   <div class="row" style="align-items:end">
+    <div><label for="ppm">Scale</label><input type="range" id="ppm" min="2.5" max="9" step="0.01"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-dd="-0.02" aria-label="Smaller">−</button><button class="btn" data-dd="0.02" aria-label="Larger">+</button><button class="btn" id="calOk">Done</button></div>
+   </div>
+  </details>
+  <div class="grid" style="margin-top:28px">
+   <div class="card">
+    <h3>Item</h3>
+    <div class="seg" id="tSeg" style="margin-bottom:12px"></div>
+    <div class="row" id="dmRow">
+     <div><label for="dm" id="dmL">Diameter (mm)</label><input id="dm" inputmode="decimal"></div>
+     <div id="einW"><label for="ein">Inner hole (mm)</label><input id="ein" inputmode="decimal"></div>
+     <div id="rimW"><label for="rim">Rim width (mm)</label><input id="rim" inputmode="decimal"></div>
+    </div>
+    <div id="rimOpt" style="margin-bottom:14px">
+     <div id="rpW"><label>Rim profile</label><div class="seg" id="rpSeg" style="margin-bottom:10px"><button data-v="flat">Flat</button><button data-v="rolled">Rolled</button><button data-v="washer">With washer line</button></div></div>
+     <label>Finish</label><div class="chips" id="finChips"></div>
+    </div>
+    <div id="xCtl"></div>
+    <div class="chips" id="tChips"></div>
+    <div class="grid out" id="tInfo" style="gap:12px;margin-top:16px"></div>
+   </div>
+   <div class="card"><h3>At true size</h3><div class="stage" id="stage"></div><p class="note" id="tNote"></p></div>
+  </div>
+  <div class="card" style="margin-top:28px"><h3>Size run at true size</h3><div class="run" id="run"></div><p class="note">Tap a size to select it. Trim dimensions vary by maker, so check the supplier's chart.</p></div>
+   <div class="card" id="trIn" style="margin-top:28px">
+   <h3>Trim library</h3>
+   <p class="mut" style="margin-top:0;max-width:65ch">Your suppliers' trims, kept across all styles. Set a quantity to add a trim to the current style's bill of materials; View shows it at true size above.</p>
+   <div class="scroll"><table id="trT"></table></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><button class="btn" id="trAdd">+ Add trim</button><button class="btn" id="trUse">Send total to costing</button><span class="out" id="trSum"></span></div>
+   <p class="note" id="trNote"></p>
+  </div>
+</div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--hair)}
+footer .acts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+</style>
+<button class="btn" id="thBtn" style="position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border-color:var(--ink);border-radius:999px;padding:0 18px;box-shadow:0 4px 14px rgba(0,0,0,.25)"></button>
+<footer class="band" id="dataIn" style="padding-bottom:96px">
+ <div class="wrap">
+  <h2 style="font-size:clamp(26px,3vw,34px)">Save, share &amp; print</h2>
+  <p class="mut" style="max-width:65ch">Everything is kept in this browser. Export a backup to keep it safe or move it to another computer.</p>
+  <div class="acts">
+   <button class="btn" id="exJson">Export backup (.json)</button>
+   <label class="btn" style="display:inline-flex;align-items:center;cursor:pointer;margin:0;font-size:16px;color:var(--ink)">Import backup<input type="file" id="imJson" accept=".json,application/json" hidden></label>
+   <button class="btn" id="exCsv">Spec sheet (.csv)</button>
+   <button class="btn" id="exHtml">Print-ready style sheet (.html)</button>
+   <button class="btn" id="dkInst" hidden>Install as desktop app</button>
+  </div>
+  <div id="imAsk" hidden><p class="warn" id="imTxt"></p><div class="acts"><button class="btn" id="imYes">Replace my data</button><button class="btn" id="imNo">Cancel</button></div></div>
+  <p class="note" id="exMsg"></p>
+  <p class="note">The style sheet opens in any browser; use Print, then Save as PDF, to hand it to the factory.</p>
+ </div>
+</footer>
+
+<style>
+.jump{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;position:sticky;top:0;z-index:5;padding:10px 0;margin:-6px 0 18px;background:var(--bg);border-bottom:1px solid var(--hair);scrollbar-width:thin}
+.jump span{flex:none;font-size:13px;color:var(--mut);align-self:center;margin-right:4px}
+.jump button{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--hair);background:var(--bg);color:var(--ink);font-weight:500;font-size:14px;white-space:nowrap}
+.jump button[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{scroll-margin-top:76px}
+</style>
+<style>
+:root{--r:light-dark(#a8102b,#ff6b7f);--hair:light-dark(#c9c9c4,#353535);--pan:light-dark(#f4f4f2,#1a1a1a);--mut:light-dark(#3d3d3d,#b4b4b4)}
+label,small,.note,.mut,th,nav a,.seg button,.jump span{font-weight:500}
+::placeholder{color:light-dark(#767676,#8a8a8a);opacity:1}
+.note{font-size:14px}
+body{font-family:Jost,Futura,'Century Gothic',system-ui,sans-serif;letter-spacing:.005em}
+h1,h2,.big,.conv input{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-weight:500;font-optical-sizing:none;font-variation-settings:'opsz' 11;letter-spacing:0}
+h3{font-weight:500}
+header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--hair)}
+header h1{font-size:clamp(40px,6vw,52px)}
+header p{color:var(--mut)}
+nav{gap:0 28px}
+nav a{color:var(--mut);padding:0;border-radius:0;font-weight:500;border-bottom:2px solid transparent}
+nav a[aria-current]{background:none;color:var(--ink);border-bottom-color:var(--ink)}
+#inTog[aria-pressed=true]{background:var(--ink)!important;color:var(--bg)!important}
+.sec h2{font-size:clamp(32px,4vw,44px)}
+.grid{gap:32px 44px}
+.card{background:none;border-top:1px solid var(--ink);border-radius:0;padding:18px 0 6px}
+input,select{border:0;border-bottom:1px solid var(--hair);border-radius:0;padding:0 2px;background:transparent}
+input:focus-visible,select:focus-visible{outline:none;border-bottom:2px solid var(--r)}
+label{font-weight:400;color:var(--mut);font-size:13px}
+.conv input{font-size:36px;height:68px}
+.seg{background:none;padding:0;gap:0 22px;border-radius:0}
+.seg button{padding:0;border-radius:0;font-weight:500;color:var(--mut);border-bottom:2px solid transparent}
+.seg button[aria-pressed=true]{background:none;color:var(--ink);border-bottom-color:var(--ink)}
+.chips button{border:1px solid var(--hair);border-radius:0}
+th,td,.lrow{border-bottom-color:var(--hair)}
+th{font-weight:500}
+tr.hit td{background:var(--pan)}
+.lbar{height:6px;border-radius:0;background:var(--pan)}
+.lbar i{border-radius:0}
+.lbar u{background:var(--r)}
+.wbar{border-radius:0;height:6px}
+.out b{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:500;font-optical-sizing:none;font-variation-settings:'opsz' 11;font-size:26px}
+</style>
+<script>
+{
+const $=id=>document.getElementById(id);
+const K='atelier-kit-v1';
+let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const SKEYS=['spt','spb','spd','ms','cz','cur','cn','fp','tr','cmt','wf','pk','lg','mk','mkx','mkm','com','vat','cl','shM','shL','shW','cols','colsEdited','ord','mkr','rolls','cal','dl','bom','fabN'];
+if(!S.styles){S.styles={s1:{no:'Style 1',nm:'',se:''}};S.sid='s1'}
+const n=v=>{const x=parseFloat(String(v).replace(',','.'));return isFinite(x)?x:NaN};
+const f2=x=>isFinite(x)?String(+x.toFixed(2)):'';
+const f1=x=>isFinite(x)?String(+x.toFixed(1)):'–';
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function frac(inch,den){if(!isFinite(inch))return'–';const neg=inch<0;let t=Math.round(Math.abs(inch)*den),w=Math.floor(t/den),r=t%den,s='';if(w)s+=w;if(r){const g=gcd(r,den);s+=(w?' ':'')+(r/g)+'/'+(den/g)}return(neg?'−':'')+(s||'0')+'″'}
+const inch=cm=>S.inch?frac(cm/2.54,8):'';
+function parseIn(s){s=String(s).trim().replace(/[″"]/g,'');if(!s)return NaN;let t=0;for(const p of s.split(/\s+/)){if(p.includes('/')){const[a,b]=p.split('/').map(Number);if(!b)return NaN;t+=a/b}else{const x=n(p);if(!isFinite(x))return NaN;t+=x}}return t}
+
+/* restore remembered inputs */
+document.querySelectorAll('[data-k]').forEach(el=>{const v=S[el.dataset.k];if(v==null)return;if(el.type==='checkbox')el.checked=!!v;else el.value=v});
+
+/* ---------- convert ---------- */
+const INC=[0.3,0.5,0.7,1,1.5,2,3,4,5,10];
+$('chips').innerHTML=INC.map(v=>`<button data-v="${v}">${v} cm = ${frac(v/2.54,16)}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('cm').value=b.dataset.v;S.cm=b.dataset.v;save();convert(true)};
+function fromIn(){const v=parseIn($('inch').value);if(isFinite(v)){$('cm').value=f2(v*2.54);S.cm=$('cm').value;save()}convert(false)}
+function convert(setIn){const cm=n($('cm').value),den=+$('den').value;if(setIn)$('inch').value=isFinite(cm)?f2(cm/2.54):'';
+ $('fracOut').textContent=frac(cm/2.54,den);
+ const err=Math.round(cm/2.54*den)/den*2.54-cm;$('fracErr').textContent=isFinite(err)?`Rounding differs from the exact value by ${f2(Math.abs(err*10))} mm`:'';
+ drawTape()}
+function drawTape(){const svg=$('tape'),w=svg.clientWidth||600,cm=Math.max(0,n($('cm').value)||0),span=w>600?30:14,st=Math.max(0,cm-span/2),pc=w/span,H=130;
+ let s=`<rect x="0" y="14" width="${w}" height="100" rx="6" fill="var(--ink)"/>`;
+ for(let m=Math.ceil(st*10);m<=(st+span)*10;m++){const x=(m/10-st)*pc,l=m%10?(m%5?10:18):30;s+=`<line x1="${x}" x2="${x}" y1="14" y2="${14+l}" stroke="var(--bg)" stroke-width="${m%10?1:1.6}"/>`;if(!(m%10))s+=`<text x="${x+3}" y="58" font-size="13" font-weight="500" fill="var(--bg)">${m/10}</text>`}
+ const pi=pc*2.54,si=st/2.54;for(let k=Math.ceil(si*8);k<=(st+span)/2.54*8;k++){const x=(k/8-si)*pi,l=k%8?(k%4?8:(k%2?0:14)):28;const L=k%8?(k%4?(k%2?7:11):16):28;s+=`<line x1="${x}" x2="${x}" y1="114" y2="${114-L}" stroke="var(--bg)" stroke-width="${k%8?1:1.6}"/>`;if(!(k%8))s+=`<text x="${x+3}" y="80" font-size="13" fill="var(--bg)">${k/8}″</text>`}
+ const nx=(cm-st)*pc;s+=`<line x1="${nx}" x2="${nx}" y1="2" y2="126" stroke="var(--r)" stroke-width="3"/><text x="4" y="11" font-size="11" fill="var(--mut)">cm</text><text x="4" y="128" font-size="11" fill="var(--mut)">inch</text>`;
+ svg.innerHTML=s}
+
+/* ---------- sizes ---------- */
+const W=[['XS','44','0–2','4–6','32–34','5',80,62,86],['S','55','4','8','36','7',84,66,90],['M','66','6–8','10–12','38–40','9–11',89,70,95],['L','77','10–12','14','42','13',94,76,100],['XL','88','14','16','44','15',100,82,106]];
+const M=[['S','90','36','46','S',90,76],['M','95','38','48','M',95,81],['L','100','40','50','L',100,86],['XL','105','42','52','LL',105,91],['XXL','110','44','54','3L',110,96]];
+const mc=v=>`${v} <small>${inch(v)}</small>`;
+function sizes(){const g=S.sz||'w';document.querySelectorAll('#szSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));
+ const t=n($('find').value),rows=g==='w'?W:M,bi=g==='w'?6:5;let best=-1,d=1e9;rows.forEach((r,i)=>{const dd=Math.abs(r[bi]-t);if(dd<d){d=dd;best=i}});
+ $('findL').textContent=g==='w'?'Find by bust (cm)':'Find by chest (cm)';
+ $('szT').innerHTML=g==='w'
+ ?`<thead><tr><th>Intl</th><th>KR</th><th>US</th><th>UK</th><th>EU</th><th>JP</th><th>Bust</th><th>Waist</th><th>Hip</th></tr></thead><tbody>${rows.map((r,i)=>`<tr${i===best&&isFinite(t)?' class="hit"':''}><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${mc(r[6])}</td><td>${mc(r[7])}</td><td>${mc(r[8])}</td></tr>`).join('')}</tbody>`
+ :`<thead><tr><th>Intl</th><th>KR</th><th>US / UK</th><th>EU</th><th>JP</th><th>Chest</th><th>Waist</th></tr></thead><tbody>${rows.map((r,i)=>`<tr${i===best&&isFinite(t)?' class="hit"':''}><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${mc(r[5])}</td><td>${mc(r[6])}</td></tr>`).join('')}</tbody>`;
+ $('szNote').textContent=g==='w'?'KR womenswear uses 44/55/66 sizing; US, UK and EU numbers are dress sizes.':'KR menswear sizes follow chest cm; US/UK and EU numbers are jacket/suit sizes.'}
+$('szSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.sz=b.dataset.g;save();sizes()};
+
+/* ---------- fabric ---------- */
+const PAIRS=[['fm','fy',1/0.9144],['fg','fo',1/33.906],['wc','wi',1/2.54]];
+PAIRS.forEach(([a,b,k])=>{$(a).addEventListener('input',()=>{$(b).value=f2(n($(a).value)*k);fabric()});$(b).addEventListener('input',()=>{$(a).value=f2(n($(b).value)/k);S[a]=$(a).value;save();fabric()});$(b).value=f2(n($(a).value)*k)});
+const WC=[['Sheer',0,100,'#e6e6e3'],['Light',100,170,'#c4c4c0'],['Medium',170,270,'#8f8f8a'],['Heavy',270,400,'#55554f'],['Very heavy',400,500,'#1e1e1b']];
+const WIDTHS=[['44/45″',112],['54″',137],['58/60″',150]];
+const wch=()=>$('wchips').innerHTML=WIDTHS.map(([l,v])=>`<button data-v="${v}">${v} cm${S.inch?' ('+l+')':''}</button>`).join('');
+wch();
+$('wchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('wc').value=b.dataset.v;$('wi').value=f2(b.dataset.v/2.54);S.wc=b.dataset.v;save()};
+function fabric(){const g=n($('fg').value),c=WC.find(x=>g>=x[1]&&g<x[2])||(g>=500?WC[4]:null);
+ $('wbar').innerHTML=`<div class="wbar">${WC.map(x=>`<span style="background:${x[3]}"></span>`).join('')}${isFinite(g)?`<div class="wmark" style="left:calc(${Math.min(100,Math.max(0,g/5))}% - 2px)"></div>`:''}</div><div class="wl"><span>0</span><span>250</span><span>500 GSM</span></div><p class="out" style="margin:10px 0 0">${c?`<b>${c[0]}</b> weight`:''}</p><p class="note">About: shirting poplin 100–130 · twill 200–250 · 12 oz denim ≈ 400 GSM</p>`;
+ const u=n($('cu').value),cc=n($('cc').value),sh=n($('cs').value)||0,wa=n($('cw').value)||0,p=n($('cp').value),per=cc*(1+sh/100)*(1+wa/100),tot=u*per;
+ $('consOut').innerHTML=[['Total metres',f1(tot)+' m'],...(S.inch?[['Total yards',f1(tot/0.9144)+' yd']]:[]),['Per unit incl. losses',f2(per)+' m'],['Fabric cost per unit',isFinite(p)?Math.round(per*p).toLocaleString():'–'],['Total fabric cost',isFinite(p)?Math.round(tot*p).toLocaleString():'–']].map(([l,v])=>`<div><small>${l}</small><br><b>${v}</b></div>`).join('')}
+
+/* ---------- pattern ---------- */
+const EASE={Fitted:[4,2,4],'Semi-fitted':[8,6,6],Relaxed:[12,10,10],Oversized:[20,16,16]};
+if(!S.body)S.body=[88,70,94];if(!S.ease)S.ease='Semi-fitted';
+$('easeSeg').innerHTML=Object.keys(EASE).map(k=>`<button data-e="${k}">${k}</button>`).join('');
+$('easeSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.ease=b.dataset.e;S.ev=null;save();ease()};
+function ease(){document.querySelectorAll('#easeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===S.ease));const ev=S.ev||EASE[S.ease];
+ $('easeT').innerHTML=`<thead><tr><th></th><th>Body</th><th>Ease</th><th>Finished</th></tr></thead><tbody>${['Bust','Waist','Hip'].map((l,i)=>`<tr><td><b>${l}</b></td><td><input data-b="${i}" value="${S.body[i]}" inputmode="decimal" aria-label="${l} body cm" style="width:5.5em"></td><td><input data-v="${i}" value="${ev[i]}" inputmode="decimal" aria-label="${l} ease cm" style="width:4.5em"></td><td><b>${f1(+S.body[i]+ +ev[i])}</b> <small>${inch(+S.body[i]+ +ev[i])}</small></td></tr>`).join('')}</tbody>`}
+$('easeT').addEventListener('change',e=>{const t=e.target;if(t.dataset.b!=null){S.body[t.dataset.b]=n(t.value)||0}if(t.dataset.v!=null){S.ev=(S.ev||EASE[S.ease]).slice();S.ev[t.dataset.v]=n(t.value)||0}save();ease()});
+const SA=[['Standard seam',1],['Overlocked / serged',0.7],['Necklines & tight curves',0.6],['Centre-back zip',1.5],['Fitting side seams',2],['Shirt hem (double fold)',1.5],['Skirt / dress hem',4],['Trouser & jacket hem',4]];
+$('saRef').innerHTML=`<tbody>${SA.map(([l,v])=>`<tr><td>${l}</td><td><b>${v} cm</b></td><td><small>${inch(v)}</small></td></tr>`).join('')}</tbody>`;
+function seam(){const w=n($('nw').value)+2*n($('ss').value),l=n($('nl').value)+n($('st').value)+n($('sh').value);$('saOut').innerHTML=`Cut piece: <b>${f1(w)} × ${f1(l)} cm</b> <small>${S.inch?inch(w)+' × '+inch(l):''}</small>`}
+const SZ=['XS','S','M','L','XL','XXL'];
+$('gb').innerHTML=SZ.map((s,i)=>`<option value="${i}">${s}</option>`).join('');if(S.gb!=null)$('gb').value=S.gb;else $('gb').value=2;
+if(!S.gr)S.gr=[['Bust',88,4],['Waist',70,4],['Hip',94,4],['Across shoulder',38,1],['Sleeve length',58,0.6],['Back length',40,0.6],['Garment length',62,1]];
+function gradeIn(){$('grIn').innerHTML=`<thead><tr><th>Measurement</th><th>Base (cm)</th><th>Step per size</th><th></th></tr></thead><tbody>${S.gr.map((r,i)=>`<tr><td><input data-r="${i}" data-c="0" aria-label="Name" style="min-width:10em"></td><td><input data-r="${i}" data-c="1" inputmode="decimal" aria-label="Base" style="width:6em"></td><td><input data-r="${i}" data-c="2" inputmode="decimal" aria-label="Step" style="width:6em"></td><td><button data-del="${i}" aria-label="Remove row" style="min-height:44px;min-width:44px;border:0;background:none;color:var(--mut);font-size:20px">×</button></td></tr>`).join('')}<tr><td colspan="4"><button id="grAdd" style="min-height:44px;padding:0 14px;border:1.5px dashed var(--line);border-radius:8px;background:none;color:var(--ink)">+ Add measurement</button></td></tr></tbody>`;
+ $('grIn').querySelectorAll('input').forEach(el=>el.value=S.gr[el.dataset.r][el.dataset.c]);gradeOut()}
+function gradeOut(){const b=+$('gb').value;$('grOut').innerHTML=`<thead><tr><th></th>${SZ.map((s,i)=>`<th${i===b?' style="color:var(--ink)"':''}>${s}${i===b?' (base)':''}</th>`).join('')}</tr></thead><tbody>${S.gr.map(r=>`<tr><td><b>${String(r[0]).replace(/[&<>"']/g,'')}</b></td>${SZ.map((s,i)=>`<td${i===b?' style="background:var(--yl)"':''}>${f1(n(r[1])+(i-b)*n(r[2]))}</td>`).join('')}</tr>`).join('')}</tbody>`}
+$('grIn').addEventListener('input',e=>{const t=e.target;if(t.dataset.r==null)return;S.gr[t.dataset.r][t.dataset.c]=t.dataset.c==='0'?t.value:t.value;save();gradeOut()});
+$('grIn').addEventListener('click',e=>{if(e.target.id==='grAdd'){S.gr.push(['New',0,0]);save();gradeIn()}const d=e.target.closest('[data-del]');if(d){S.gr.splice(+d.dataset.del,1);save();gradeIn()}});
+
+/* ---------- skirt ---------- */
+/* length groups: [name, lo, hi] as a fraction of the base ('ht','arm','ins'), or 'cm' for fixed */
+const P={
+ skirts:{t:'Skirt lengths',from:'from natural waist',groups:[['ht',[['Micro mini',.21,.23],['Mini',.24,.27],['Above knee',.30,.32],['Knee',.34,.36],['Midi',.40,.44],['Mid-calf',.46,.49],['Maxi (ankle)',.55,.58],['Floor',.60,.62]]]]},
+ tops:{t:'Tops, dresses & outerwear',from:'from high point shoulder (HPS)',groups:[['ht',[['Cropped top',.21,.25],['Waist length',.25,.27],['Regular / hip',.36,.39],['Tunic',.43,.48],['Mini dress',.46,.50],['Knee dress',.56,.60],['Midi dress',.64,.70],['Maxi dress',.83,.89],['Hip jacket',.40,.44],['Mid-thigh coat',.50,.55],['Knee coat',.58,.64],['Long coat',.74,.80]]]]},
+ sleeves:{t:'Sleeve lengths',from:'from shoulder point',groups:[['arm',[['Cap',.10,.15],['Short',.30,.40],['Elbow',.55,.60],['Three-quarter',.72,.80],['Seven-eighths (bracelet)',.85,.90],['Long (wrist)',1,1.03],['Extra long / bishop',1.05,1.12]]]],extra:[['Cuff depth, shirt','6–7 cm'],['Cuff depth, French (folded)','6–7 cm finished, 13–14 cut'],['Rib cuff, knit','5–8 cm'],['Long-sleeve ease over arm length','+1–2 cm for wrist cover'],['Bicep ease, woven','+5–8 cm over body']]},
+ trousers:{t:'Trouser & shorts lengths',from:'inseam, crotch to hem',groups:[['cm',[['Micro short',5,8],['Short (mid-thigh)',13,18],['Bermuda',25,30]]],['ins',[['Capri',.70,.80],['Cropped / ankle',.88,.93],['Full, no break',.97,1],['Full, slight break',1,1.02],['Wide leg with heels',1.04,1.10]]]],extra:[['Low rise (front)','18–21 cm'],['Mid rise (front)','23–26 cm'],['High rise (front)','28–32 cm'],['Back rise over front','+8–10 cm'],['Waistband height','3–4 cm (wide 5–7)'],['Hem width: skinny / straight / wide','28–32 / 38–44 / 50–60+ cm circ.']]},
+ apron:{t:'Overalls & apron pants',custom:1},
+ necks:{t:'Necklines & neck heights',table:[['Crew neck','Rib width 1.5–2.5 cm · front drop 7–9 cm · back drop 1.5–2.5 cm'],['Mock neck','Finished height 4–6 cm, single layer or double-folded'],['Turtleneck','Cut 18–25 cm, folds to 9–12 cm finished'],['Funnel neck','6–9 cm, stands away from the neck'],['Roll neck','Folded 6–10 cm, softer and looser than a turtleneck'],['V-neck','Depth 12–20 cm from HPS'],['Scoop','Front drop 12–16 cm'],['Boat / bateau','Width 26–30 cm · front drop 3–5 cm'],['Square','Width 16–20 cm · depth 10–14 cm'],['Henley placket','Length 12–16 cm · width 2.5–3 cm'],['Neck opening (pullover)','Min. head circumference ≈ 58 cm, or add a closure']]},
+ collars:{t:'Collars & lapels',table:[['Shirt collar stand','2.5–3.5 cm at CB'],['Shirt collar leaf (fall)','4–4.5 cm at CB, covers the stand by 0.5–1 cm'],['Collar point: classic / spread / button-down','6–7.5 / 6–7 / 7–8 cm'],['Shirt collar length','Neck + 1.5–2 cm ease'],['Band / mandarin','2.5–4 cm'],['Peter Pan','5–7 cm wide'],['Sailor','Back square ≈ 20–23 cm deep'],['Polo (knit)','7–8 cm at CB'],['Notch lapel: slim / classic / wide','5–6 / 7–9 / 10–11 cm'],['Peak lapel','8–10 cm'],['Shawl collar','6–10 cm at widest'],['Hood','Height 33–36 cm · depth 22–25 cm']]}
+};
+const PK=Object.keys(P);
+$('pSeg').innerHTML=PK.map(k=>`<button data-p="${k}">${{skirts:'Skirts',tops:'Tops & dresses',sleeves:'Sleeves',trousers:'Trousers',apron:'Overalls & apron',necks:'Necklines',collars:'Collars'}[k]}</button>`).join('');
+$('pSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.pt=b.dataset.p;save();lens()};
+const bars=(rows,base)=>{const vals=rows.map(([l,a,b])=>base==='cm'?[a,b]:[a*BV[base],b*BV[base]]),mx=Math.max(...vals.map(v=>v[1]));return rows.map(([l],i)=>{const[lo,hi]=vals[i];return`<div class="lrow"><span>${l}</span><div class="lbar"><i style="width:${lo/mx*100}%"></i><u style="left:${lo/mx*100}%;width:${(hi-lo)/mx*100}%"></u></div><span>${isFinite(lo)?`<b>${Math.round(lo)}–${Math.round(hi)}</b> cm<br><small>${S.inch?inch(lo)+'–'+inch(hi):''}</small>`:'–'}</span></div>`}).join('')};
+const BV={};
+const RISE=[['Ultra high',-3],['High waist',0],['Mid rise',5],['Low rise',9]];
+const sub=t=>`<h3 style="font-size:17px;margin:22px 0 4px">${t}</h3>`;
+function apron(){const H=BV.ht,I=BV.ins,sc=H/163,rs=RISE.find(r=>r[0]===S.rise)||RISE[1],off=rs[1]*sc,WF=.615*H-off,rise=WF-I;
+ const seg=`<div class="seg" id="riseSeg" style="margin:4px 0 6px">${RISE.map(r=>`<button data-r="${r[0]}" aria-pressed="${r===rs}">${r[0]}</button>`).join('')}</div><p class="note" style="margin:6px 0 0">${off<0?`Waistline sits about ${f1(-off)} cm above the natural waist`:off?`Waistline sits about ${f1(off)} cm below the natural waist`:'Waistline sits at the natural waist'} · body rise ≈ ${f1(rise)} cm (waistline to crotch)</p>`;
+ const out=[['Shortall',rise+8,rise+15],['Cropped overall',rise+.88*I,rise+.93*I],['Full length',rise+.97*I,rise+I],['Wide leg, floor',rise+1.02*I,rise+1.06*I]];
+ const bib=[['Low bib (under bust)',.075*H+off,.09*H+off],['Mid bib (mid-chest)',.12*H+off,.14*H+off],['High bib (to armpit)',.15*H+off,.17*H+off]];
+ const st=.38*H+off+6,strap=[['Strap, cut length incl. buckle allowance',st-4,st+4]];
+ const ap=[['Hip apron',.22*H-off,.26*H-off],['Knee apron',.34*H-off,.36*H-off],['Mid-calf apron',.46*H-off,.49*H-off],['Ankle apron',.55*H-off,.58*H-off]];
+ const ex=[['Front bib width','22–28 cm at top'],['Back bib height (if any)','14–20 cm above waistline'],['Strap width','3–4 cm (wide 5–6 cm)'],['Side opening / button placket','15–18 cm'],['Apron width, half wrap','0.5–0.6 × hip'],['Apron width, full wrap','1.0–1.1 × hip'],['Apron ties','2 × 60–90 cm long, 2–4 cm wide']];
+ return seg+sub('Overall outseam <small style="font-weight:400">waistline to hem</small>')+bars(out,'cm')+sub('Bib height <small style="font-weight:400">above waistline</small>')+bars(bib,'cm')+sub('Straps')+bars(strap,'cm')+sub('Apron panel length <small style="font-weight:400">from waistline</small>')+bars(ap,'cm')+`<table style="margin-top:16px"><tbody>${ex.map(([a,b])=>`<tr><td>${a}</td><td style="white-space:normal"><b>${b}</b></td></tr>`).join('')}</tbody></table><p class="note">Strap length is an estimate. Cut long and fit on the body. A lower waistline makes the bib taller and the apron panel shorter.</p>`}
+$('pBody').addEventListener('click',e=>{const b=e.target.closest('#riseSeg button');if(!b)return;S.rise=b.dataset.r;save();lens()});
+function lens(){BV.ht=n($('ht').value);BV.arm=n($('arm').value);BV.ins=n($('ins').value);const k=PK.includes(S.pt)?S.pt:'skirts',p=P[k];
+ document.querySelectorAll('#pSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===k));$('skirtTools').hidden=k!=='skirts';
+ let h=`<div class="card"><h3>${p.t}${p.from?` <small style="font-weight:400;font-size:15px">${p.from}</small>`:''}</h3>`;
+ if(p.groups)h+=p.groups.map(([b,r])=>bars(r,b)).join('<div style="height:14px"></div>');
+ if(p.custom)h+=apron();
+ if(p.table)h+=`<div class="scroll"><table class="stack"><thead><tr><th>Style</th><th>Typical</th></tr></thead><tbody>${p.table.map(([a,b])=>`<tr><td><b>${a}</b></td><td style="white-space:normal">${b}</td></tr>`).join('')}</tbody></table></div>`;
+ if(p.extra)h+=`<table style="margin-top:16px"><tbody>${p.extra.map(([a,b])=>`<tr><td>${a}</td><td style="white-space:normal"><b>${b}</b></td></tr>`).join('')}</tbody></table>`;
+ $('pBody').innerHTML=h+'</div>'}
+const SIL=[['pencil','Pencil (taper 4 cm)'],['straight','Straight'],['a16','Slight A-line',1.6],['a18','A-line',1.8],['a22','Full A-line',2.2],['q','Quarter circle'],['h','Half circle'],['f','Full circle']];
+$('sil').innerHTML=SIL.map(s=>`<option value="${s[0]}">${s[1]}${s[2]?' · 1:'+s[2]:''}</option>`).join('');$('sil').value=S.sil||'a18';
+$('sil').addEventListener('change',()=>{const s=SIL.find(x=>x[0]===$('sil').value);if(s[2]){$('ratio').value=s[2];S.ratio=s[2];save()}skirt()});
+function skirt(){const Wv=n($('kw').value),Hv=n($('kh').value),L=n($('kl').value),sil=$('sil').value,isA=sil[0]==='a';$('ratio').disabled=!isA;
+ let hem,rad=null,ang=null,fab='';
+ if(sil==='pencil')hem=Hv-4;else if(sil==='straight')hem=Hv;else if(isA)hem=Wv*n($('ratio').value);
+ else{ang={q:Math.PI/2,h:Math.PI,f:2*Math.PI}[sil];rad=Wv/ang;hem=ang*(rad+L);const R=rad+L;fab=sil==='f'?`${f1(2*R)} × ${f1(2*R)} cm`:sil==='h'?`${f1(2*R)} × ${f1(R)} cm`:`${f1(R)} × ${f1(R)} cm`}
+ const ratio=hem/Wv,warn=isA&&hem<Hv;
+ $('skOut').innerHTML=`<div class="grid" style="gap:12px">${[['Hem circumference',`${f1(hem)} cm`,inch(hem)],['Waist : hem',`1 : ${f2(ratio)}`,''],['Quarter panel (W / H / hem)',`${f1(Wv/4)} / ${f1(Hv/4)} / ${f1(hem/4)}`,'cm'],...(rad?[['Waist radius',`${f1(rad)} cm`,inch(rad)],['Fabric area before SA',fab,'+ seam & hem allowance']]:[])].map(([l,v,s])=>`<div><small>${l}</small><br><b>${v}</b> <small>${s}</small></div>`).join('')}</div>${warn?'<p class="warn">Hem is narrower than the hip at this ratio. Raise the ratio, or the skirt becomes tapered.</p>':''}`;
+ drawSkirt(Wv,Hv,L,hem)}
+function drawSkirt(Wv,Hv,L,hem){const svg=$('sk'),w=svg.clientWidth||400,h=300,hd=Math.min(20,L*.4),ws=[Wv/2,Hv/2,hem/2];if(!ws.every(isFinite)||!(L>0)){svg.innerHTML='';return}
+ const mxw=Math.max(...ws),sc=Math.min((w-150)/mxw,(h-40)/L),cx=w/2,y0=20,yh=y0+hd*sc,y1=y0+L*sc,pt=(x,y)=>`${cx+x*sc},${y}`;
+ const hipW=Math.max(ws[1],Math.min(ws[2],ws[1])),poly=[pt(-ws[0]/2,y0),pt(ws[0]/2,y0),pt(ws[1]/2,yh),pt(ws[2]/2,y1),pt(-ws[2]/2,y1),pt(-ws[1]/2,yh)].join(' ');
+ const lab=(y,t)=>`<text x="${w-4}" y="${y+4}" text-anchor="end" font-size="13" fill="var(--mut)">${t}</text>`;
+ svg.innerHTML=`<polygon points="${poly}" fill="var(--pan)" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/><line x1="${cx}" x2="${cx}" y1="${y0}" y2="${y1}" stroke="var(--ink)" stroke-dasharray="3 4" opacity=".4"/>${lab(y0,'waist '+f1(Wv))}${lab(yh,'hip '+f1(Hv))}${lab(y1,'hem '+f1(hem))}<text x="4" y="${(y0+y1)/2}" font-size="13" fill="var(--mut)">${f1(L)} cm</text>`}
+
+/* ---------- wiring ---------- */
+$('inTog').onclick=()=>{S.inch=!S.inch;save();all()};
+/* ---------- glossary: [category, English, Korean, workroom term, origin] ---------- */
+const G=[
+['Measurements','Total length','총장 · 기장','기장',''],
+['Measurements','Chest width','가슴단면','품',''],
+['Measurements','Shoulder','어깨','가다','肩 kata'],
+['Measurements','Ease','여유분','유도리','ゆとり yutori'],
+['Measurements','Rise (crotch)','밑위','마다','股 mata'],
+['Measurements','Inseam length','안솔기 길이','마다시다','股下 matashita'],
+['Measurements','Thigh width','허벅지 둘레','와다리','渡り watari'],
+['Measurements','Knee width','무릎 둘레','히자','膝 hiza'],
+['Measurements','Hem / hem opening','밑단','스소','裾 suso'],
+['Measurements','Grade increment','사이즈 편차','편차',''],
+['Measurements','Tolerance','허용오차','공차','公差 kōsa'],
+['Garment parts','Body panel','몸판','미고로','身頃 migoro'],
+['Garment parts','Front','앞판','마에','前 mae'],
+['Garment parts','Sleeve','소매','소데','袖 sode'],
+['Garment parts','Sleeveless','민소매','소데나시','袖なし sodenashi'],
+['Garment parts','Sleeve cap','소매산','소데야마','袖山 sodeyama'],
+['Garment parts','Armhole','진동','소데구리','袖ぐり sodeguri'],
+['Garment parts','Sleeve opening / cuff','소매부리','소데구치','袖口 sodeguchi'],
+['Garment parts','Raglan sleeve','래글런 소매','나그랑','ラグラン raguran'],
+['Garment parts','Collar','칼라','에리','襟 eri'],
+['Garment parts','Collar stand','칼라 스탠드','다이에리','台襟 daieri'],
+['Garment parts','Neckline','목둘레','에리구리','襟ぐり eriguri'],
+['Garment parts','Lapel','라펠','가에리','返り kaeri'],
+['Garment parts','Turtleneck','터틀넥','도꾸리 · 폴라','徳利 tokkuri'],
+['Garment parts','Mock neck','모크넥','반도꾸리 · 반폴라',''],
+['Garment parts','Facing','안단','미까에시','見返し mikaeshi'],
+['Garment parts','Front placket','앞단','마에다테','前立て maedate'],
+['Garment parts','Waistband','허리밴드','고시','腰 koshi'],
+['Garment parts','Trouser turn-up','밑단 접단','가부라','カブラ kabura'],
+['Garment parts','Gusset','무','마찌','襠 machi'],
+['Garment parts','Rib (cuff, hem, neck)','립 · 고무단','시보리','絞り shibori'],
+['Garment parts','Trousers','바지','즈봉','ズボン zubon'],
+['Garment parts','Jacket / top','상의','우와기','上着 uwagi'],
+['Sewing','Seam allowance','시접','누이시로','縫い代 nuishiro'],
+['Sewing','Pressed-open seam','가름솔','와리','割り wari'],
+['Sewing','Seam pressed to one side','뉨솔','가다오시','片倒し kataoshi'],
+['Sewing','French seam','통솔','',''],
+['Sewing','Flat-felled seam','쌈솔','',''],
+['Sewing','Lockstitch (single needle)','본봉','본봉','本縫い hon-nui'],
+['Sewing','Twin-needle stitch','쌍침','',''],
+['Sewing','Coverstitch','삼봉 · 이봉','삼봉',''],
+['Sewing','Overlock','오버록','오바로꾸 · 오바','オーバーロック'],
+['Sewing','Topstitch','상침','스티치',''],
+['Sewing','Rolled / double-fold hem','말아박기','미쓰마끼','三つ巻 mitsumaki'],
+['Sewing','Blind hem (hand)','공그르기','마쯔리','まつり matsuri'],
+['Sewing','Blind-stitch machine','블라인드 스티치','스쿠이','すくい sukui'],
+['Sewing','Basting','시침질','시쯔께','しつけ shitsuke'],
+['Sewing','Backtack','되박음질','가에시','返し kaeshi'],
+['Sewing','Tack / stop point','고정','도메','止め tome'],
+['Sewing','Attaching (e.g. collar attach)','달기 · 부착','쓰께 (에리쓰께)','付け tsuke'],
+['Sewing','Button sewing','단추 달기','보단쓰께','ボタン付け botan-tsuke'],
+['Sewing','Stitches per length','땀수','땀',''],
+['Sewing','Seam puckering','퍼커링','울음 (운다)',''],
+['Sewing','Sewing machine / operator','재봉틀 / 재봉사','미싱 / 미싱사','ミシン mishin'],
+['Sewing','Thread','실','이또','糸 ito'],
+['Sewing','Finishing & pressing','마무리 · 프레스','시아게','仕上げ shiage'],
+['Fabric & cutting','Fabric','원단','기지','生地 kiji'],
+['Fabric & cutting','Right side','겉면','오모테','表 omote'],
+['Fabric & cutting','Wrong side / lining','안면 / 안감','우라','裏 ura'],
+['Fabric & cutting','Interfacing','심지','싱','芯 shin'],
+['Fabric & cutting','Pocketing fabric','주머니감','스레기','スレキ sureki'],
+['Fabric & cutting','Selvage','식서 끝 · 원단 귀','미미','耳 mimi'],
+['Fabric & cutting','Lengthwise grain (warp)','식서','다테','縦 tate'],
+['Fabric & cutting','Crosswise grain (weft)','푸서','요꼬','横 yoko'],
+['Fabric & cutting','Bias','바이어스','나나메','斜め naname'],
+['Fabric & cutting','Print / pattern on fabric','무늬 · 프린트','가라','柄 gara'],
+['Fabric & cutting','Stripe / check matching','무늬 맞춤','가라 맞춤','柄 gara'],
+['Fabric & cutting','Fold / crease','접는 선','오리','折り ori'],
+['Fabric & cutting','Notch','노치','가위집',''],
+['Fabric & cutting','Pattern','패턴','본',''],
+['Fabric & cutting','Cutting','재단','다찌','裁ち tachi'],
+['Fabric & cutting','Fabric defect / scratch','원단 불량','기스','傷 kizu'],
+['Fabric & cutting','Yard','야드','마','碼'],
+['Fabric & cutting','Roll of fabric','원단 롤','절',''],
+['Trims','Trims','부자재','부자재',''],
+['Trims','Zipper','지퍼','자꾸','チャック chakku'],
+['Trims','Eyelet / grommet','아일렛','하도메','鳩目 hatome'],
+['Trims','Hook and eye','훅','호크',''],
+['Trims','Snap button','스냅','똑딱이',''],
+['Trims','Hook-and-loop tape','벨크로','찍찍이',''],
+['Trims','Elastic','고무줄','고무 · 밴딩',''],
+['Trims','Shoulder pad','어깨 패드','어깨뽕',''],
+['Production','Tech pack / work order','작업지시서','작지',''],
+['Production','Fabric consumption per garment','요척','요척','用尺 yōshaku'],
+['Production','Delivery deadline','납기','납기','納期 nōki'],
+['Production','Inspection','검품','검품','検品 kenpin'],
+['Production','Shade difference','색차 · 이색','이색',''],
+['Production','Bulk production','메인 생산 · 본생산','본작업',''],
+];
+const GC=['All',...new Set(G.map(g=>g[0]))];
+$('gSeg').innerHTML=GC.map(c=>`<button data-c="${c}">${c}</button>`).join('');
+$('gSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.gc=b.dataset.c;save();gloss()};
+function gloss(){const c=GC.includes(S.gc)?S.gc:'All',q=$('gq').value.trim().toLowerCase();document.querySelectorAll('#gSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+ const rows=G.filter(g=>(c==='All'||g[0]===c)&&(!q||g.join(' ').toLowerCase().includes(q)));
+ $('gT').innerHTML=`<thead><tr><th>English</th><th>Korean</th><th>Workroom term</th><th>Origin</th></tr></thead><tbody>${rows.map(g=>`<tr><td><b>${g[1]}</b></td><td>${g[2]}</td><td style="color:var(--r);font-weight:500">${g[3]||'—'}</td><td class="mut" style="white-space:normal">${g[4]}</td></tr>`).join('')}</tbody>`;
+ $('gN').textContent=rows.length?`${rows.length} terms`:'No matching terms.'}
+/* ---------- production ---------- */
+const SPEC={
+tee:['Tee / top',[['Body length (HPS)','총장 (HPS)',62,1,1,'L'],['Chest width ½','가슴단면',47,2,1,'W'],['Hem width ½','밑단단면',46,2,1,'W'],['Shoulder width','어깨너비',38,1,.5,'W'],['Sleeve length','소매길이',20,.5,.5,'L'],['Sleeve opening ½','소매부리 단면',16,.5,.5,'W'],['Armhole (straight)','진동 (직선)',20,1,.5,'L'],['Neck width','목너비',18,.5,.5,'W'],['Front neck drop','앞목깊이',8,0,.5,'L'],['Back neck drop','뒷목깊이',2,0,.3,'L'],['Neck rib height','목립 높이',2,0,.2,'L']]],
+shirt:['Shirt',[['Body length (CB)','총장 (CB)',70,1,1,'L'],['Chest width ½','가슴단면',52,2,1,'W'],['Waist width ½','허리단면',50,2,1,'W'],['Hem width ½','밑단단면',52,2,1,'W'],['Shoulder width','어깨너비',40,1,.5,'W'],['Sleeve length','소매길이',59,.6,1,'L'],['Cuff length','커프스 길이',22,.5,.5,'W'],['Cuff height','커프스 높이',6,0,.2,'L'],['Collar length','칼라 길이',40,1,.5,'W'],['Collar point','칼라 포인트',7,0,.2,'L'],['Collar stand height','칼라 스탠드 높이',3,0,.2,'L'],['Armhole (straight)','진동 (직선)',23,1,.5,'L']]],
+jacket:['Jacket',[['Body length (CB)','총장 (CB)',68,1,1,'L'],['Chest width ½','가슴단면',51,2,1,'W'],['Waist width ½','허리단면',47,2,1,'W'],['Hem width ½','밑단단면',52,2,1,'W'],['Shoulder width','어깨너비',39,1,.5,'W'],['Across back','등너비',37,1,.5,'W'],['Sleeve length','소매길이',60,.6,1,'L'],['Bicep width ½','소매통 단면',18,.7,.5,'W'],['Sleeve opening ½','소매부리 단면',13,.4,.3,'W'],['Armhole (straight)','진동 (직선)',24,1,.5,'L'],['Lapel width','라펠 폭',8,0,.3,'W']]],
+dress:['Dress',[['Body length (HPS)','총장 (HPS)',105,1,1,'L'],['Bust width ½','가슴단면',46,2,1,'W'],['Waist width ½','허리단면',37,2,1,'W'],['Hip width ½','엉덩이단면',50,2,1,'W'],['Hem sweep ½','밑단 스윕 단면',70,2,1.5,'W'],['Shoulder width','어깨너비',37,1,.5,'W'],['Armhole (straight)','진동 (직선)',21,1,.5,'L'],['Neck width','목너비',18,.5,.5,'W'],['Front neck drop','앞목깊이',10,0,.5,'L']]],
+skirt:['Skirt',[['Waist width ½','허리단면',35,2,1,'W'],['Hip width ½ (18 cm down)','엉덩이단면 (18 cm 아래)',49,2,1,'W'],['Hem sweep ½','밑단 스윕 단면',60,2,1.5,'W'],['Length','기장',60,.5,1,'L'],['Waistband height','허리밴드 높이',3.5,0,.2,'L'],['Zip length','지퍼 길이',18,0,.5,'L']]],
+trousers:['Trousers',[['Waist width ½','허리단면',36,2,1,'W'],['Hip width ½','엉덩이단면',50,2,1,'W'],['Front rise','앞밑위',26,.6,.5,'L'],['Back rise','뒷밑위',36,.8,.5,'L'],['Thigh width ½','허벅지단면 (와다리)',31,1.2,.5,'W'],['Knee width ½','무릎단면 (히자)',22,.7,.5,'W'],['Leg opening ½','밑단단면',20,.5,.5,'W'],['Inseam','인심 (마다시다)',74,0,1,'L'],['Outseam','아웃심',100,.6,1,'L'],['Waistband height','허리밴드 높이',4,0,.2,'L'],['Fly length','앞지퍼 (마에다테) 길이',17,.5,.3,'L']]],
+overalls:['Overalls',[['Waist width ½','허리단면',38,2,1,'W'],['Hip width ½','엉덩이단면',52,2,1,'W'],['Front rise','앞밑위',27,.6,.5,'L'],['Thigh width ½','허벅지단면',32,1.2,.5,'W'],['Leg opening ½','밑단단면',22,.5,.5,'W'],['Inseam','인심',74,0,1,'L'],['Bib height above waist','가슴판 높이',22,.5,.5,'L'],['Bib width','가슴판 폭',26,1,.5,'W'],['Strap length','멜빵 길이',70,1,1,'L']]]
+};
+const SK=Object.keys(SPEC);
+if(!S.spd)S.spd={};if(!S.ms)S.ms={};
+$('spT').innerHTML=SK.map(k=>`<option value="${k}">${SPEC[k][0]}</option>`).join('');$('spT').value=SK.includes(S.spt)?S.spt:'tee';
+$('spB').innerHTML=SZ.map((z,i)=>`<option value="${i}">${z}</option>`).join('');$('spB').value=S.spb??2;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const spRows=()=>S.spd[$('spT').value]||SPEC[$('spT').value][1];
+const spOwn=()=>{const t=$('spT').value;if(!S.spd[t])S.spd[t]=JSON.parse(JSON.stringify(SPEC[t][1]));return S.spd[t]};
+const spVal=(r,i)=>n(r[2])+(i-(+$('spB').value))*n(r[3]);
+function spec(){const b=+$('spB').value,R=spRows();
+ $('spTab').innerHTML=`<thead><tr><th></th><th>Point of measure</th><th>측정부위</th><th>Tol ±</th><th>Grade</th>${SZ.map((z,i)=>`<th${i===b?' style="color:var(--ink)"':''}>${z}</th>`).join('')}<th></th></tr></thead><tbody>${R.map((r,j)=>`<tr><td class="mut">${String.fromCharCode(65+j)}</td><td><input data-sr="${j}" data-sc="0" value="${esc(r[0])}" aria-label="Point of measure" style="min-width:11em"></td><td><input data-sr="${j}" data-sc="1" value="${esc(r[1])}" aria-label="측정부위" style="min-width:9em"></td><td><input data-sr="${j}" data-sc="4" value="${r[4]}" inputmode="decimal" aria-label="Tolerance" style="width:4em"></td><td><input data-sr="${j}" data-sc="3" value="${r[3]}" inputmode="decimal" aria-label="Grade" style="width:4em"></td>${SZ.map((z,i)=>i===b?`<td style="background:var(--pan)"><input data-sr="${j}" data-sc="2" value="${r[2]}" inputmode="decimal" aria-label="${z} value" style="width:4.5em;font-weight:600"></td>`:`<td data-cell="${j}-${i}">${f1(spVal(r,i))}</td>`).join('')}<td><button class="btn" data-sdel="${j}" aria-label="Remove point" style="border:0;color:var(--mut)">×</button></td></tr>`).join('')}</tbody>`;
+ check();shrink();if(typeof flat==='function'){flat();lrT()}}
+function spCells(){const R=spRows();document.querySelectorAll('#spTab [data-cell]').forEach(c=>{const[j,i]=c.dataset.cell.split('-').map(Number);c.textContent=f1(spVal(R[j],i))})}
+$('spTab').addEventListener('input',e=>{const t=e.target;if(t.dataset.sr==null)return;const R=spOwn();R[t.dataset.sr][t.dataset.sc]=t.value;save();spCells();check();shrink();if(t.dataset.sc==='0'){flat();lrT()}});
+$('spTab').addEventListener('click',e=>{const d=e.target.closest('[data-sdel]');if(!d)return;spOwn().splice(+d.dataset.sdel,1);save();spec()});
+$('spT').addEventListener('change',()=>{S.spt=$('spT').value;save();spec()});
+$('spB').addEventListener('change',()=>{S.spb=+$('spB').value;save();spec()});
+$('spAdd').onclick=()=>{spOwn().push(['New point','새 측정부위',0,0,.5,'W']);save();spec()};
+$('spReset').onclick=()=>{delete S.spd[$('spT').value];save();spec()};
+const flash=(b,t)=>{const o=b.textContent;b.textContent=t;setTimeout(()=>b.textContent=o,1500)};
+const copyText=(b,txt)=>{try{navigator.clipboard.writeText(txt).then(()=>flash(b,'Copied'),()=>flash(b,'Copy blocked'))}catch(e){flash(b,'Copy blocked')}};
+$('spCopy').onclick=e=>{const R=spRows();copyText(e.currentTarget,[['','Point of measure','측정부위','Tol ±',...SZ].join('\t'),...R.map((r,j)=>[String.fromCharCode(65+j),r[0],r[1],r[4],...SZ.map((z,i)=>f1(spVal(r,i)))].join('\t'))].join('\n'))};
+/* sample check */
+$('ckSeg').innerHTML=SZ.map((z,i)=>`<button data-i="${i}">${z}</button>`).join('');
+$('ckSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.cz=+b.dataset.i;save();check();shrink()};
+const cz=()=>S.cz??+$('spB').value;
+const msKey=()=>$('spT').value+'|'+cz();
+function ckRow(j){const R=spRows(),r=R[j],m=(S.ms[msKey()]||[])[j],sp=spVal(r,cz()),tol=n(r[4]),v=n(m);if(!isFinite(v))return['','—',''];const d=v-sp;return[(d>0?'+':'')+f1(d),Math.abs(d)<=tol+1e-9?'Within':d>0?'Over':'Under',Math.abs(d)<=tol+1e-9?'ok':'bad']}
+function ckSum(){const R=spRows();let a=0,o=0;R.forEach((r,j)=>{const x=ckRow(j);if(x[0]!==''){a++;if(x[2]==='ok')o++}});$('ckSum').innerHTML=a?`<b>${o} of ${a}</b> measured points within tolerance${a-o?` · <span class="bad">${a-o} out</span>`:''}`:'<span class="mut">Type the measured sample values to check them.</span>'}
+function check(){const R=spRows(),z=cz();document.querySelectorAll('#ckSeg button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===z));const M=S.ms[msKey()]||[];
+ $('ckTab').innerHTML=`<thead><tr><th>Point</th><th>Spec</th><th>Tol</th><th>Measured</th><th>Diff</th><th></th></tr></thead><tbody>${R.map((r,j)=>{const x=ckRow(j);return`<tr><td>${esc(r[0])}</td><td>${f1(spVal(r,z))}</td><td class="mut">±${r[4]}</td><td><input data-ms="${j}" value="${M[j]??''}" inputmode="decimal" aria-label="Measured ${esc(r[0])}" style="width:5em"></td><td id="ckd${j}">${x[0]}</td><td id="cks${j}" class="${x[2]}">${x[0]===''?'':x[1]}</td></tr>`}).join('')}</tbody>`;ckSum()}
+$('ckTab').addEventListener('input',e=>{const t=e.target;if(t.dataset.ms==null)return;const k=msKey();if(!S.ms[k])S.ms[k]=[];S.ms[k][t.dataset.ms]=t.value;save();const j=+t.dataset.ms,x=ckRow(j);$('ckd'+j).textContent=x[0];$('cks'+j).textContent=x[0]===''?'':x[1];$('cks'+j).className=x[2];ckSum()});
+/* shrinkage */
+function shrink(){const M=n($('shM').value),pL=(M-n($('shL').value))/M*100,pW=(M-n($('shW').value))/M*100,R=spRows(),z=cz();
+ $('shPct').innerHTML=`<div><small>Length (warp) shrinkage</small><br><b>${f1(pL)}%</b></div><div><small>Width (weft) shrinkage</small><br><b>${f1(pW)}%</b></div>`;
+ $('shTab').innerHTML=`<thead><tr><th>Point (${SZ[z]})</th><th>Finished</th><th>Direction</th><th>Pattern</th></tr></thead><tbody>${R.map(r=>{const v=spVal(r,z),p=r[5]==='L'?pL:pW;return`<tr><td>${esc(r[0])}</td><td>${f1(v)}</td><td class="mut">${r[5]==='L'?'Length':'Width'}</td><td><b>${f1(v/(1-p/100))}</b></td></tr>`}).join('')}</tbody>`}
+$('shIn').addEventListener('input',e=>{if(['shM','shL','shW'].includes(e.target.id))shrink()});
+/* costing */
+if(!S.com)S.com='x';
+$('coSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.com=b.dataset.v;$('mk').value=S.com==='x'?(S.mkx||3.5):(S.mkm||65);save();cost()};
+function cost(){document.querySelectorAll('#coSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.com));$('mkL').textContent=S.com==='x'?'Markup ×':'Target margin %';
+ if(S.com==='x')S.mkx=$('mk').value;else S.mkm=$('mk').value;
+ const c=$('cur').value,v=id=>n($(id).value)||0,fab=v('cn')*v('fp'),parts=[['Fabric',fab],['Trims',v('tr')],['CMT',v('cmt')],['Wash & finish',v('wf')],['Packaging',v('pk')]],fob=parts.reduce((a,p)=>a+p[1],0),log=fob*v('lg')/100,land=fob+log;parts.push(['Logistics',log]);
+ const mk=v('mk'),ret=S.com==='x'?land*mk:land/(1-Math.min(mk,99)/100),vat=$('vat').checked,rv=vat?ret*1.1:ret,mg=ret?(1-land/ret)*100:0,round=c==='₩'?Math.ceil(rv/1000)*1000:Math.ceil(rv)-.01;
+ const m=x=>c+(c==='₩'||c==='¥'?Math.round(x).toLocaleString():x.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}));
+ const col=['var(--r)','#55554f','#8f8f8a','#b0b0ab','#c9c9c4','#dededa'];
+ $('coBar').innerHTML=`<div class="cbar">${parts.map((p,i)=>`<span style="width:${land?p[1]/land*100:0}%;background:${col[i]}"></span>`).join('')}</div><div class="ckl">${parts.map((p,i)=>`<span><i style="display:inline-block;width:10px;height:10px;background:${col[i]};margin-right:6px"></i>${p[0]} ${m(p[1])} <small>${land?Math.round(p[1]/land*100):0}%</small></span>`).join('')}</div>`;
+ $('coOut').innerHTML=[['FOB cost',m(fob)],['Landed cost',m(land)],[`Retail${vat?' incl. VAT':''}`,m(rv)],['Rounded price',m(round)],['Gross margin',f1(mg)+'%'],['Markup',f2(land?ret/land:0)+'×']].map(([l,x])=>`<div><small>${l}</small><br><b>${x}</b></div>`).join('')}
+$('coIn').addEventListener('input',()=>{cost();if(!n(O().c))order()});$('coIn').addEventListener('change',cost);
+$('mk').value=S.com==='x'?(S.mkx||$('mk').value):(S.mkm||65);
+
+/* ---------- fabric reference ---------- */
+const FR=[
+['Woven','Poplin','포플린','100–130','112–150','Cotton, CVC','Shirts, dresses'],
+['Woven','Oxford','옥스포드','120–160','150','Cotton','Button-down shirts'],
+['Woven','Chambray','샴브레이','110–150','150','Cotton','Shirts, light dresses'],
+['Woven','Lawn','론','70–100','112–150','Cotton','Blouses, linings'],
+['Woven','Voile','보일','60–90','140–150','Cotton, poly','Sheer blouses'],
+['Woven','Chiffon','쉬폰','40–70','140–150','Silk, poly','Sheer layers, scarves'],
+['Woven','Crepe de chine','크레이프 드 신','80–120','140','Silk, poly','Blouses, slip dresses'],
+['Woven','Satin','새틴','90–150','140–150','Silk, poly, acetate','Dresses, lining'],
+['Woven','Linen','린넨','130–250','140–150','Linen','Summer shirts, trousers'],
+['Woven','Twill','트윌','180–280','150','Cotton','Trousers, jackets'],
+['Woven','Gabardine','개버딘','200–300','150','Wool, poly, cotton','Trousers, trench coats'],
+['Woven','Denim','데님','340–475 (10–14 oz)','145–155','Cotton','Jeans, jackets'],
+['Woven','Canvas','캔버스','270–400','150','Cotton','Workwear, bags'],
+['Woven','Corduroy','코듀로이 (골덴)','250–350','145','Cotton','Trousers, jackets'],
+['Woven','Wool flannel','울 플란넬','250–350','150','Wool','Suiting, trousers'],
+['Woven','Tweed','트위드','300–500','150','Wool','Jackets, skirts'],
+['Woven','Melton','멜톤','450–700','150','Wool','Coats'],
+['Knit','Single jersey','싱글저지 (텐셀·면)','140–200','160–180','Cotton, modal','T-shirts'],
+['Knit','Interlock','인터록','180–250','160–180','Cotton','Tees, kidswear'],
+['Knit','Rib','립 (시보리)','200–300','tubular','Cotton + elastane','Cuffs, collars, fitted tops'],
+['Knit','Pique','피케','180–240','160–180','Cotton','Polo shirts'],
+['Knit','French terry','프렌치테리 (쭈리)','250–350','170–180','Cotton','Sweatshirts'],
+['Knit','Fleece','기모 (fleece)','280–400','170–180','Cotton, poly','Sweatshirts, hoodies'],
+['Knit','Ponte','폰테','280–350','150','Viscose, nylon + elastane','Structured dresses, trousers']
+];
+if(!S.frk)S.frk='Woven';
+$('frSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.frk=b.dataset.v;save();fref()};
+$('frq').addEventListener('input',fref);
+function fref(){const q=$('frq').value.trim().toLowerCase();document.querySelectorAll('#frSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.frk));
+ const R=FR.filter(f=>q?f.join(' ').toLowerCase().includes(q):f[0]===S.frk);
+ $('frT').innerHTML=`<thead><tr><th>Fabric</th><th>한국어</th><th>GSM</th><th>Width (cm)</th><th>Fibre</th><th>Used for</th><th></th></tr></thead><tbody>${R.map(f=>`<tr><td><b>${f[1]}</b></td><td>${f[2]}</td><td><button class="btn" data-g="${parseInt(f[3])}" style="min-height:36px;padding:0 10px">${f[3]}</button></td><td>${f[4]}</td><td style="white-space:normal">${f[5]}</td><td style="white-space:normal">${f[6]}</td><td><button class="btn" data-fu="${FR.indexOf(f)}" style="min-height:36px;padding:0 10px;white-space:nowrap">Use for style</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No match.</td></tr>'}</tbody>`}
+$('frT').addEventListener('click',e=>{const u=e.target.closest('[data-fu]');if(u){const f=FR[+u.dataset.fu],w=parseInt(f[4]);$('fabN').value=f[1]+' '+f[2].split(' ')[0];S.fabN=$('fabN').value;if(w){$('wc').value=w;$('wi').value=f2(w/2.54);S.wc=w;if(S.mkr){S.mkr.w=w;$('mkW').value=w;mkOut()}}const g=f[3].match(/\d+/g);if(g){const v=Math.round((+g[0]+ +(g[1]||g[0]))/2);$('fg').value=v;$('fo').value=f2(v/33.906);S.fg=v}save();fabric();flash(u,'Set');return}const b=e.target.closest('[data-g]');if(!b)return;const lo=+b.dataset.g,txt=b.textContent.match(/\d+/g),g=txt.length>1?Math.round((+txt[0]+ +txt[1])/2):lo;$('fg').value=g;$('fo').value=f2(g/33.906);S.fg=g;save();fabric();$('fg').scrollIntoView({block:'center',behavior:'smooth'})});
+/* ---------- colour board ---------- */
+if(!S.cols)S.cols=[['Ink black','#1c1c1e',''],['Bone','#e6e1d6',''],['Carmine','#a8102b',''],['Sage','#9aa58c',''],['Slate blue','#5b6b82','']];
+const cmykLine=h=>{const c=rgbOf(h);return c?`${h.toUpperCase()} · RGB ${c.join(', ')} · CMYK ${cmyk(...c).join(' / ')}`:''};
+function cboard(){$('cbBoard').innerHTML=S.cols.map(c=>`<div style="flex:1 1 60px;height:84px;background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'#ccc'}" title="${esc(c[0])}"></div>`).join('');
+ $('cbList').innerHTML=S.cols.map((c,i)=>`<div style="display:grid;grid-template-columns:52px minmax(0,1.3fr) minmax(0,1fr) 44px;gap:8px;align-items:center;margin-bottom:6px"><input type="color" data-ci="${i}" data-cc="1" value="${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'#cccccc'}" aria-label="Colour" style="padding:2px;height:44px"><input data-ci="${i}" data-cc="0" value="${esc(c[0])}" aria-label="Colour name"><input data-ci="${i}" data-cc="2" value="${esc(c[2])}" placeholder="Pantone / lab dip code" aria-label="Colour code"><button class="btn" data-cdel="${i}" aria-label="Remove colour" style="border:0;color:var(--mut)">×</button><small id="cbk${i}" style="grid-column:2/-1;margin:-4px 0 6px">${esc(cmykLine(c[1]))}</small></div>`).join('');
+ $('cbNote').textContent=S.colsEdited?'':'Sample swatches; replace with your season’s colours.'}
+$('cbList').addEventListener('input',e=>{const t=e.target;if(t.dataset.ci==null)return;S.cols[t.dataset.ci][t.dataset.cc]=t.value;S.colsEdited=1;save();if(t.dataset.cc==='1'){$('cbBoard').children[t.dataset.ci].style.background=t.value;$('cbk'+t.dataset.ci).textContent=cmykLine(t.value)}});
+$('cbList').addEventListener('click',e=>{const d=e.target.closest('[data-cdel]');if(!d)return;S.cols.splice(+d.dataset.cdel,1);S.colsEdited=1;save();cboard()});
+$('cbAdd').onclick=()=>{S.cols.push(['New colour','#888888','']);S.colsEdited=1;save();cboard()};
+$('cbCopy').onclick=e=>copyText(e.currentTarget,S.cols.map(c=>{const r=rgbOf(c[1]);return[c[0],c[1].toUpperCase(),r?'RGB '+r.join(','):'',r?'CMYK '+cmyk(...r).join('/'):'',c[2]].filter(Boolean).join(' — ')}).join('\n'));
+/* ---------- care label ---------- */
+const FIB=[['Cotton','면'],['Polyester','폴리에스터'],['Nylon','나일론'],['Wool','모'],['Linen','마'],['Silk','견'],['Viscose','레이온'],['Elastane','폴리우레탄'],['Acrylic','아크릴'],['Cashmere','캐시미어'],['Lyocell','라이오셀'],['Modal','모달']];
+const CW={w30:['Machine wash 30°C','물세탁 30°C (세탁기)'],w40:['Machine wash 40°C','물세탁 40°C (세탁기)'],hw:['Hand wash 30°C','손세탁 30°C'],nw:['Do not wash','물세탁 금지']};
+const CB={nb:['Do not bleach','표백 금지'],ob:['Non-chlorine bleach only','산소계 표백제만 사용'],ab:['Any bleach','염소·산소계 표백 가능']};
+const CD={nd:['Do not tumble dry','기계건조 금지'],dl:['Tumble dry low','기계건조 저온'],dn:['Tumble dry normal','기계건조 보통'],df:['Dry flat','뉘어서 건조']};
+const CI={i1:['Iron low (110°C)','다림질 저온 (110°C)'],i2:['Iron medium (150°C)','다림질 중온 (150°C)'],i3:['Iron high (200°C)','다림질 고온 (200°C)'],ni:['Do not iron','다림질 금지']};
+const CC={cp:['Dry clean (P)','드라이클리닝 (퍼클로로에틸렌)'],cf:['Dry clean (F)','드라이클리닝 (석유계)'],nc:['Do not dry clean','드라이클리닝 금지']};
+const KSW={w30:'물세탁 30°C (세탁기 사용 가능)',w40:'물세탁 40°C (세탁기 사용 가능)',hw:'손세탁 30°C (약하게)',nw:'물세탁 불가'},KSB={nb:'염소계 표백 불가',ob:'염소계 표백 불가 (산소계 사용 가능)',ab:'염소계·산소계 표백 가능'},KSD={nd:'기계건조 불가',dl:'기계건조 저온',dn:'기계건조 가능',df:'뉘어서 건조'},KSI={i1:'다림질 80~120°C',i2:'다림질 140~160°C',i3:'다림질 180~210°C',ni:'다림질 불가'},KSC={cp:'드라이클리닝 가능 (퍼클로로에틸렌 또는 석유계)',cf:'드라이클리닝 가능 (석유계)',nc:'드라이클리닝 불가'};
+const PART={s:['Shell','겉감'],l:['Lining','안감'],f:['Filling','충전재']};
+const CX={inside:['Wash inside out','뒤집어서 세탁'],like:['Wash with like colours','비슷한 색상끼리 세탁'],sep:['Wash separately','단독 세탁'],wring:['Do not wring','비틀어 짜지 마십시오']};
+if(!S.cl)S.cl={f:[['Cotton',95],['Elastane',5]],w:'w30',b:'nb',d:'nd',i:'i2',c:'nc',x:['inside'],o:'Korea',ok:'대한민국'};
+const CL=S.cl;if(!CL.m)CL.m='ks';CL.f.forEach(f=>{if(!f[2])f[2]='s'});['sz','dt','mk','ad','ph'].forEach(k=>{if(CL[k]==null)CL[k]=''});[['clw',CW,'w'],['clb',CB,'b'],['cld',CD,'d'],['cli',CI,'i'],['clc',CC,'c']].forEach(([id,o,k])=>{$(id).innerHTML=Object.entries(o).map(([v,t])=>`<option value="${v}">${t[0]}</option>`).join('');$(id).value=CL[k];$(id).dataset.cl=k});
+$('clX').innerHTML=Object.entries(CX).map(([v,t])=>`<label><input type="checkbox" data-cx="${v}"${CL.x.includes(v)?' checked':''}> ${t[0]}</label>`).join('');
+$('clo').value=CL.o;$('clok').value=CL.ok;['sz','dt','mk','ad','ph'].forEach(k=>$('cl'+k).value=CL[k]);
+$('clM').onclick=e=>{const b=e.target.closest('button');if(!b)return;CL.m=b.dataset.m;save();care()};
+function clFib(){$('clF').innerHTML=CL.f.map((f,i)=>`<div style="display:grid;grid-template-columns:6.5em minmax(0,1fr) 5em 44px;gap:8px;margin-bottom:6px"><select data-fi="${i}" data-fc="2" aria-label="Part">${Object.entries(PART).map(([k,v])=>`<option value="${k}"${f[2]===k?' selected':''}>${v[1]}</option>`).join('')}</select><select data-fi="${i}" data-fc="0" aria-label="Fibre">${FIB.map(b=>`<option${b[0]===f[0]?' selected':''}>${b[0]}</option>`).join('')}</select><input data-fi="${i}" data-fc="1" value="${f[1]}" inputmode="decimal" aria-label="Percent"><button class="btn" data-fdel="${i}" aria-label="Remove fibre" style="border:0;color:var(--mut)">×</button></div>`).join('')}
+const SY={
+tub:(t,x)=>`<path d="M4 12 L8 31 H28 L32 12"/><path d="M4 12 q3.5 -4 7 0 t7 0 t7 0 t7 0"/>${t?`<text x="18" y="27" text-anchor="middle" font-size="9" stroke="none" fill="#111">${t}</text>`:''}${x?`<path d="M14 28 v-5 m2.6 5 v-6 m2.6 6 v-6 m2.6 6 v-4 M13 28 h10"/>`:''}`,
+tri:k=>`<path d="M18 5 L33 31 H3 Z"/>${k==='ob'?'<path d="M14 28 L20 14 M19 28 L25 14"/>':''}`,
+sq:k=>`<rect x="5" y="5" width="26" height="26"/>${k==='df'?'<path d="M10 18 H26"/>':`<circle cx="18" cy="18" r="9"/>${k==='dl'?'<circle cx="18" cy="18" r="1.4" fill="#111"/>':k==='dn'?'<circle cx="15.5" cy="18" r="1.4" fill="#111"/><circle cx="20.5" cy="18" r="1.4" fill="#111"/>':''}`}`,
+iron:k=>`<path d="M5 28 H31 V24 C31 15 25 12 17 12 H12 C8 12 5 19 5 28 Z"/>${['i1','i2','i3'].includes(k)?[0,1,2].slice(0,+k[1]).map(j=>`<circle cx="${18+(j-(+k[1]-1)/2)*5}" cy="22" r="1.4" fill="#111"/>`).join(''):''}`,
+dc:k=>`<circle cx="18" cy="18" r="13"/>${k!=='nc'?`<text x="18" y="22.5" text-anchor="middle" font-size="12" stroke="none" fill="#111">${k==='cp'?'P':'F'}</text>`:''}`,
+x:'<path d="M3 3 L33 33 M33 3 L3 33"/>'};
+const sym=(g,cross)=>`<svg width="40" height="40" viewBox="0 0 36 36" fill="none" stroke="#111" stroke-width="1.6" aria-hidden="true">${g}${cross?SY.x:''}</svg>`;
+function care(){const ks=CL.m==='ks',ko=k=>FIB.find(b=>b[0]===k)?.[1]||k;
+ document.querySelectorAll('#clM button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===CL.m));$('clReq').hidden=!ks;
+ $('clMN').textContent=ks?'For sale in Korea: care instructions in Korean following KS K 0021 (text is allowed in place of symbols), composition split by part, plus maker, address, phone, size and production date.':'For export: ISO 3758 symbols with English and Korean text.';
+ const parts=Object.keys(PART).map(k=>[k,CL.f.filter(f=>f[2]===k).sort((a,b)=>n(b[1])-n(a[1]))]).filter(p=>p[1].length);
+ const warn=parts.filter(([k,F])=>Math.abs(F.reduce((a,f)=>a+(n(f[1])||0),0)-100)>.01).map(([k])=>(ks?PART[k][1]:PART[k][0]));
+ const multi=parts.length>1;
+ const enC=parts.map(([k,F])=>(multi?PART[k][0]+': ':'')+F.map(f=>`${n(f[1])}% ${f[0]}`).join(', ')).join(' / ');
+ const krC=parts.map(([k,F])=>(multi||ks?PART[k][1]+' ':'')+F.map(f=>`${ko(f[0])} ${n(f[1])}%`).join(', ')).join(' / ');
+ const xs=CL.x.map(k=>CX[k]);let html,txt;
+ const IC=[sym(SY.tub(CL.w==='w30'?'30':CL.w==='w40'?'40':'',CL.w==='hw'),CL.w==='nw'),sym(SY.tri(CL.b),CL.b==='nb'),sym(SY.sq(CL.d),CL.d==='nd'),sym(SY.iron(CL.i),CL.i==='ni'),sym(SY.dc(CL.c),CL.c==='nc')];
+ if(ks){const L=[KSW[CL.w],KSB[CL.b],KSD[CL.d],KSI[CL.i],KSC[CL.c],...xs.map(x=>x[1])];
+  const info=[['치수',CL.sz],['제조연월',CL.dt],['제조국',CL.ok],['제조자/수입자',CL.mk],['주소',CL.ad],['전화',CL.ph]];
+  const KIe={i1:'Iron 80–120°C',i2:'Iron 140–160°C',i3:'Iron 180–210°C',ni:'Do not iron'};
+  const Le=[CW[CL.w][0],CB[CL.b][0],CD[CL.d][0],KIe[CL.i],CC[CL.c][0],...xs.map(x=>x[0])];
+  const infoE=[['Size',CL.sz],['Production date',CL.dt],['Country of origin',CL.o],['Manufacturer / importer',CL.mk],['Address',CL.ad],['Phone',CL.ph]];
+  const enP=parts.map(([k,F])=>PART[k][0]+': '+F.map(f=>`${n(f[1])}% ${f[0]}`).join(', ')).join(' / ');
+  const cap=[KSW[CL.w],KSB[CL.b],KSD[CL.d],KSI[CL.i],KSC[CL.c]],capE=Le.slice(0,5);
+  const card=(t1,comp,t2,lines,inf,miss)=>`<div style="background:#fff;color:#111;border:1px solid var(--hair);flex:1 1 260px;max-width:360px;padding:18px 20px;font-size:14px;line-height:1.55"><p style="margin:0 0 4px;font-weight:600">${t1}</p><p style="margin:0 0 10px">${esc(comp)}</p><p style="margin:0 0 4px;font-weight:600">${t2}</p><p style="margin:0 0 10px">${lines.map(esc).join('<br>')}</p><p style="margin:0">${inf.map(([a,b])=>`${a}: ${b?esc(b):`<span style="color:#a8102b">${miss}</span>`}`).join('<br>')}</p></div>`;
+  html=`<div style="margin-bottom:14px"><p style="margin:0 0 6px;font-weight:500">Suggested symbols</p><div style="display:flex;gap:10px;flex-wrap:wrap">${IC.map((g,i)=>`<figure style="margin:0;width:84px;text-align:center;font-size:12px;line-height:1.3;color:var(--mut)"><div style="background:#fff;display:inline-block;border:1px solid var(--hair);padding:4px">${g}</div><figcaption style="margin-top:4px">${esc(cap[i])}<br>${esc(capE[i])}</figcaption></figure>`).join('')}</div><p class="note" style="margin-top:8px">These show which care symbol to use for each instruction. KS K 0021 symbol artwork can differ in detail from these international-style drawings, so have your label supplier set the final symbols. The Korean text meets the rule on its own.</p></div><div style="display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start">${card('섬유의 조성',krC,'취급상 주의사항',L,info,'미입력')}${card('Fibre composition',enP,'Care instructions',Le,infoE,'not filled in')}</div>`;
+  txt=['[한국어]','섬유의 조성: '+krC,'취급상 주의사항:',...L.map(l=>'- '+l),...info.map(([a,b])=>`${a}: ${b}`),'','[English]','Fibre composition: '+enP,'Care instructions:',...Le.map(l=>'- '+l),...infoE.map(([a,b])=>`${a}: ${b}`)].join('\n');
+  const miss=info.filter(([a,b])=>!b).map(([a])=>a);if(miss.length)html+=`<p class="warn">Required for Korean labels, still empty: ${miss.join(', ')}</p>`}
+ else{const lines=[[CW,CL.w],[CB,CL.b],[CD,CL.d],[CI,CL.i],[CC,CL.c]].map(([o,k])=>o[k]);
+  const icons=IC.join('');
+  html=`<div style="background:#fff;color:#111;border:1px solid var(--hair);max-width:340px;padding:18px 20px;font-size:14px;line-height:1.5"><div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px">${icons}</div><p style="margin:0 0 8px"><b>${esc(enC)}</b><br>${esc(krC)}</p><p style="margin:0 0 8px">${[...lines,...xs].map(l=>l[0]).join(' · ')}</p><p style="margin:0 0 8px">${[...lines,...xs].map(l=>l[1]).join(' · ')}</p><p style="margin:0">${CL.sz?'Size '+esc(CL.sz)+' · ':''}Made in ${esc(CL.o)} · 제조국: ${esc(CL.ok)}</p></div>`;
+  txt=[enC,krC,[...lines,...xs].map(l=>l[0]).join(', '),[...lines,...xs].map(l=>l[1]).join(', '),`Made in ${CL.o} / 제조국: ${CL.ok}`].join('\n')}
+ if(warn.length)html+=`<p class="warn">Composition doesn't add up to 100% for: ${warn.join(', ')}</p>`;
+ html+='<p class="note">A starting point only. Confirm the final label with your label supplier or a testing lab, as the rules get revised.</p>';
+ $('clOut').innerHTML=html;$('clOut').dataset.txt=txt}
+$('clIn').addEventListener('input',e=>{const t=e.target;if(t.dataset.fi!=null){CL.f[t.dataset.fi][t.dataset.fc]=t.dataset.fc==='1'?t.value:t.value}else if(t.dataset.cl){CL[t.dataset.cl]=t.value}else if(t.dataset.cx){CL.x=[...document.querySelectorAll('#clX input:checked')].map(c=>c.dataset.cx)}else if(t.id==='clo')CL.o=t.value;else if(t.id==='clok')CL.ok=t.value;else if(/^cl(sz|dt|mk|ad|ph)$/.test(t.id))CL[t.id.slice(2)]=t.value;else return;save();care()});
+$('clIn').addEventListener('change',e=>{if(e.target.matches('select,input[type=checkbox]'))$('clIn').dispatchEvent(new Event('input'))});
+$('clIn').addEventListener('click',e=>{const d=e.target.closest('[data-fdel]');if(d){CL.f.splice(+d.dataset.fdel,1);save();clFib();care()}if(e.target.id==='clAdd'){CL.f.push(['Polyester',0,'s']);save();clFib();care()}if(e.target.id==='clCopy')copyText(e.target,$('clOut').dataset.txt)});
+
+/* ---------- body measurement sheet ---------- */
+const BMP=[['Height','키','Standing straight, head to floor, without shoes.'],['Bust','가슴둘레','Around the fullest part of the bust, tape level.'],['Underbust','밑가슴둘레','Around the ribcage just under the bust.'],['Waist','허리둘레','Around the natural waist, the narrowest point.'],['High hip','배둘레','About 8–10 cm below the waist.'],['Hip','엉덩이둘레','Around the fullest part of the seat, tape level.'],['Neck base','목밑둘레','Around the base of the neck, through the front neck point.'],['Shoulder width','어깨너비','Shoulder point to shoulder point across the back.'],['Across back','등너비','Across the back between the armhole creases.'],['Back length','등길이','Back neck point to natural waist.'],['Front length','앞길이','High point shoulder over the bust to waist.'],['Arm length','팔길이','Shoulder point over a slightly bent elbow to wrist bone.'],['Upper arm','위팔둘레','Around the fullest part of the upper arm.'],['Wrist','손목둘레','Around the wrist bone.'],['Waist to hip','엉덩이길이','Natural waist down the side to the hip line.'],['Crotch depth','밑위길이','Seated: side waist down to the chair seat.'],['Inseam','다리안쪽길이','Crotch to floor along the inner leg.'],['Thigh','넙다리둘레','Around the fullest part of the upper thigh.'],['Knee','무릎둘레','Around the knee, leg straight.'],['Calf','장딴지둘레','Around the fullest part of the calf.'],['Ankle','발목둘레','Around the narrowest part above the ankle bone.'],['Head','머리둘레','Around the head above the ears, for hoods and necklines.']];
+if(!S.bm)S.bm={n:['Fit model A','',''],v:{}};
+[0,1,2].forEach(i=>$('bm'+i).value=S.bm.n[i]);
+function bsheet(){$('bmT').innerHTML=`<thead><tr><th>Measurement</th><th>측정부위</th><th>How to measure</th>${S.bm.n.map((m,i)=>`<th>${esc(m||'Model '+(i+1))} (cm)</th>`).join('')}</tr></thead><tbody>${BMP.map((p,j)=>`<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td style="white-space:normal;min-width:16em" class="mut">${p[2]}</td>${[0,1,2].map(i=>`<td><input data-bv="${j}-${i}" value="${esc(S.bm.v[j+'-'+i]||'')}" inputmode="decimal" aria-label="${p[0]} model ${i+1}" style="width:5em"></td>`).join('')}</tr>`).join('')}</tbody>`}
+$('bmIn').addEventListener('input',e=>{const t=e.target;if(t.dataset.bv){S.bm.v[t.dataset.bv]=t.value;save()}else if(t.dataset.bm!=null){S.bm.n[t.dataset.bm]=t.value;save();document.querySelectorAll('#bmT th')[3+ +t.dataset.bm].textContent=(t.value||'Model '+(+t.dataset.bm+1))+' (cm)'}});
+$('bmCopy').onclick=e=>copyText(e.currentTarget,[['Measurement','측정부위',...S.bm.n.map((m,i)=>m||'Model '+(i+1))].join('\t'),...BMP.map((p,j)=>[p[0],p[1],...[0,1,2].map(i=>S.bm.v[j+'-'+i]||'')].join('\t'))].join('\n'));
+$('bmClear').onclick=()=>{S.bm.v={};save();bsheet()};
+
+/* ---------- flats ---------- */
+const FL={
+top:['M130,30 Q150,52 170,30 L210,45 L250,95 L228,112 L200,95 L200,260 L100,260 L100,95 L72,112 L50,95 L90,45 Z','<path d="M128,30 Q150,58 172,30" fill="none"/>',{len:[124,30,124,260],chest:[100,100,200,100],hem:[100,250,200,250],shoulder:[90,41,210,41],slv:[214,50,252,92],slvop:[250,95,228,112],arm:[200,95,210,45],neckw:[130,22,170,22],fnd:[150,30,150,50],bnd:[164,30,164,37],rib:[178,31,181,40],waist:[100,175,200,175]},270],
+long:['M130,30 Q150,52 170,30 L210,45 L255,205 L232,212 L200,100 L200,260 L100,260 L100,100 L68,212 L45,205 L90,45 Z','',{len:[124,30,124,260],chest:[100,110,200,110],waist:[100,175,200,175],hem:[100,250,200,250],shoulder:[90,41,210,41],acb:[104,78,196,78],slv:[216,48,258,200],slvop:[232,212,255,205],cufh:[262,186,256,206],bicep:[211,62,200,100],arm:[200,100,210,45],coll:[128,24,172,24],colp:[170,46,180,32],stand:[176,30,176,38],lapel:[150,110,168,110],neckw:[130,22,170,22],fnd:[150,30,150,50]},270],
+dress:['M128,28 Q150,55 172,28 L200,36 Q196,70 205,90 L198,140 L240,330 L60,330 L102,140 L95,90 Q104,70 100,36 Z','',{len:[122,28,122,330],chest:[96,88,204,88],waist:[102,140,198,140],hip:[91,190,209,190],hem:[60,322,240,322],shoulder:[100,31,200,31],arm:[200,36,205,90],neckw:[128,22,172,22],fnd:[150,28,150,55]},340],
+skirt:['M110,40 L190,40 L196,80 L220,300 L80,300 L104,80 Z','<path d="M110,52 L191,52" fill="none"/>',{waist:[110,34,190,34],hip:[101,110,199,110],hem:[80,292,220,292],len:[150,40,150,300],wb:[200,40,200,52],fly:[182,56,182,130]},310],
+trousers:['M100,40 L200,40 L210,110 L215,320 L168,320 L152,130 L148,130 L132,320 L85,320 L90,110 Z','<path d="M100,52 L200,52 M150,52 L150,118" fill="none"/>',{waist:[100,34,200,34],hip:[92,90,208,90],frise:[144,40,144,130],brise:[156,40,156,132],thigh:[90,145,149,145],knee:[88,225,143,225],legop:[85,312,132,312],inseam:[149,140,134,318],outseam:[94,40,86,318],wb:[206,40,206,52],fly:[160,56,160,118]},330],
+};
+FL.overalls=[FL.trousers[0]+' M118,40 L118,-22 L182,-22 L182,40 M120,-22 L112,-60 M180,-22 L188,-60',FL.trousers[1],Object.assign({},FL.trousers[2],{bibh:[110,40,110,-22],bibw:[118,-30,182,-30],strap:[190,-22,196,-58]}),330,-70];
+const FMAP={tee:'top',shirt:'long',jacket:'long',dress:'dress',skirt:'skirt',trousers:'trousers',overalls:'overalls'};
+const PK2=[[/leg opening/i,'legop'],[/sleeve opening|cuff length/i,'slvop'],[/cuff height/i,'cufh'],[/collar stand/i,'stand'],[/collar point/i,'colp'],[/collar length/i,'coll'],[/neck rib/i,'rib'],[/neck width/i,'neckw'],[/front neck/i,'fnd'],[/back neck/i,'bnd'],[/across back/i,'acb'],[/bicep/i,'bicep'],[/lapel/i,'lapel'],[/sleeve length/i,'slv'],[/armhole/i,'arm'],[/shoulder/i,'shoulder'],[/front rise/i,'frise'],[/back rise/i,'brise'],[/thigh/i,'thigh'],[/knee/i,'knee'],[/inseam/i,'inseam'],[/outseam/i,'outseam'],[/waistband/i,'wb'],[/fly|zip/i,'fly'],[/bib height/i,'bibh'],[/bib width/i,'bibw'],[/strap/i,'strap'],[/chest|bust/i,'chest'],[/waist/i,'waist'],[/hip/i,'hip'],[/hem/i,'hem'],[/length/i,'len']];
+function flatSvg(type,rows,big){const f=FL[FMAP[type]]||FL.top,[d,extra,A,h,top]=[f[0],f[1],f[2],f[3],f[4]||0],used={};
+ const mk=rows.map((r,j)=>{const k=(PK2.find(([re])=>re.test(r[0]))||[])[1];if(!k||!A[k]||used[k])return'';used[k]=1;const[x1,y1,x2,y2]=A[k],mx=(x1+x2)/2,my=(y1+y2)/2,L=String.fromCharCode(65+j);return`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#a8102b" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="${x1}" cy="${y1}" r="2" fill="#a8102b"/><circle cx="${x2}" cy="${y2}" r="2" fill="#a8102b"/><circle cx="${mx}" cy="${my}" r="8" fill="#a8102b"/><text x="${mx}" y="${my+4}" text-anchor="middle" font-size="11" font-weight="600" fill="#fff" font-family="sans-serif">${L}</text>`}).join('');
+ return`<svg viewBox="30 ${top-6} 240 ${h-top+12}" width="100%" style="display:block;max-height:${big?520:360}px" role="img" aria-label="Flat sketch with points of measure"><g fill="${big?'#f4f4f2':'var(--pan)'}" stroke="${big?'#111':'var(--ink)'}" stroke-width="1.4" stroke-linejoin="round"><path d="${d}"/>${extra}</g>${mk}</svg>`}
+function flat(){$('flat').innerHTML=flatSvg($('spT').value,spRows())}
+/* ---------- length rule fill ---------- */
+function lrOpts(){const o=[];['skirts','tops','sleeves','trousers'].forEach(k=>P[k].groups.forEach(([b,r])=>r.forEach((x,i)=>o.push([`${P[k].t.split(/[ ,&]/)[0]} · ${x[0]}`,b,x[1],x[2]]))));return o}
+const LRO=lrOpts();
+$('lrR').innerHTML=LRO.map((o,i)=>`<option value="${i}">${o[0]}</option>`).join('');
+function lrT(){$('lrT').innerHTML=spRows().map((r,j)=>`<option value="${j}">${String.fromCharCode(65+j)} · ${esc(r[0])}</option>`).join('');const j=spRows().findIndex(r=>/length/i.test(r[0]));if(j>=0)$('lrT').value=j}
+$('lrGo').onclick=()=>{const o=LRO[+$('lrR').value],bv={ht:n($('ht').value),arm:n($('arm').value),ins:n($('ins').value),cm:1}[o[1]],v=Math.round((o[2]+o[3])/2*bv*2)/2;if(!isFinite(v))return;const R=spOwn();R[+$('lrT').value][2]=v;save();spec();$('lrOut').textContent=`Set to ${v} cm`};
+/* ---------- size ratio & order ---------- */
+if(!S.ord)S.ord={q:300,c:'',g:2,w:5,r:[0,1,2,2,1,0]};
+const O=()=>S.ord;
+function order(){const o=O(),q=n(o.q)||0,b=+$('spB').value,c0=n(o.c)||n($('cn').value)||0,g=n(o.g)||0,w=n(o.w)||0,R=o.r.map(x=>Math.max(0,n(x)||0)),sum=R.reduce((a,x)=>a+x,0);
+ let u=R.map(x=>sum?q*x/sum:0),fl=u.map(Math.floor),rem=q-fl.reduce((a,x)=>a+x,0);u.map((x,i)=>[x-Math.floor(x),i]).sort((a,b)=>b[0]-a[0]).slice(0,rem).forEach(([_,i])=>fl[i]++);
+ const cons=SZ.map((z,i)=>c0*(1+(i-b)*g/100)),fab=fl.map((x,i)=>x*cons[i]*(1+w/100)),tot=fab.reduce((a,x)=>a+x,0);
+ $('orT').innerHTML=`<thead><tr><th>Size</th><th>Ratio</th><th>Units</th><th>요척 (m)</th><th>Fabric (m)</th></tr></thead><tbody>${SZ.map((z,i)=>`<tr><td><b>${z}</b>${i===b?' <small>base</small>':''}</td><td><input data-or="${i}" value="${o.r[i]}" inputmode="decimal" aria-label="${z} ratio" style="width:4em"></td><td id="oru${i}">${fl[i]}</td><td id="orc${i}">${f2(cons[i])}</td><td id="orf${i}">${f1(fab[i])}</td></tr>`).join('')}</tbody>`;
+ $('orSum').innerHTML=`<b>${f1(tot)} m</b> total fabric${S.inch?` · ${f1(tot/0.9144)} yd`:''} for ${fl.reduce((a,x)=>a+x,0)} units`}
+function orderUp(){const keep=document.activeElement?.dataset?.or;order();if(keep!=null)$('orT').querySelector(`[data-or="${keep}"]`)?.focus()}
+['orQ','orC','orG','orW'].forEach(id=>{const k={orQ:'q',orC:'c',orG:'g',orW:'w'}[id];$(id).value=O()[k];$(id).addEventListener('input',()=>{O()[k]=$(id).value;save();order()})});
+$('orC').placeholder='from costing';
+$('orT').addEventListener('change',e=>{const t=e.target;if(t.dataset.or==null)return;O().r[t.dataset.or]=t.value;save();order()});
+/* ---------- marker estimate ---------- */
+if(!S.mkr)S.mkr={w:150,e:80,p:[['Front',52,66,1],['Back',52,66,1],['Sleeve',44,24,2],['Neck rib',50,5,1]]};
+const MK=()=>S.mkr;
+function marker(){const m=MK(),W=n(m.w)/100,E=n(m.e)/100,area=m.p.reduce((a,p)=>a+n(p[1])*n(p[2])*(n(p[3])||0),0)/1e4,len=W&&E?area/(W*E):NaN;
+ $('mkT').innerHTML=`<thead><tr><th>Piece</th><th>W cm</th><th>L cm</th><th>Qty</th><th></th></tr></thead><tbody>${m.p.map((p,i)=>`<tr>${[0,1,2,3].map(c=>`<td><input data-mp="${i}-${c}" value="${esc(p[c])}" ${c?'inputmode="decimal" style="width:4.5em"':'style="min-width:8em"'} aria-label="Piece"></td>`).join('')}<td><button class="btn" data-mdel="${i}" aria-label="Remove piece" style="border:0;color:var(--mut)">×</button></td></tr>`).join('')}</tbody>`;mkOut(area,len)}
+function mkOut(area,len){if(area==null){const m=MK(),W=n(m.w)/100,E=n(m.e)/100;area=m.p.reduce((a,p)=>a+n(p[1])*n(p[2])*(n(p[3])||0),0)/1e4;len=W&&E?area/(W*E):NaN}
+ $('mkOut').innerHTML=[['Piece area',f2(area)+' m²'],['Fabric per garment',f2(len)+' m'],...(S.inch?[['In yards',f2(len/0.9144)+' yd']]:[])].map(([l,v])=>`<div><small>${l}</small><br><b>${v}</b></div>`).join('')+`<div><button class="btn" id="mkUse">Use as 요척 in costing</button></div>`;
+ $('mkUse').onclick=()=>{if(!isFinite(len))return;$('cn').value=f2(len);S.cn=$('cn').value;save();cost();order();flash($('mkUse'),'Done')}}
+$('mkW').value=MK().w;$('mkE').value=MK().e;
+$('mkIn').addEventListener('input',e=>{const t=e.target;if(t.id==='mkW')MK().w=t.value;else if(t.id==='mkE')MK().e=t.value;else if(t.dataset.mp){const[i,c]=t.dataset.mp.split('-');MK().p[i][c]=t.value}else return;save();mkOut()});
+$('mkIn').addEventListener('click',e=>{const d=e.target.closest('[data-mdel]');if(d){MK().p.splice(+d.dataset.mdel,1);save();marker()}if(e.target.id==='mkAdd'){MK().p.push(['Piece',20,20,1]);save();marker()}});
+/* ---------- production calendar ---------- */
+const pad=x=>String(x).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,fmt=d=>`${d.getFullYear()}.${pad(d.getMonth()+1)}.${pad(d.getDate())}`,pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+if(!S.cal){const d=new Date();d.setDate(d.getDate()+90);S.cal={d:iso(d),s:[['Design & tech pack','디자인·작업지시서',7],['Proto sample','1차 샘플',10],['Fit & revisions','핏 수정',7],['Fabric & trims in','원부자재 입고',21],['PP sample','생산 전 샘플',7],['Cutting','재단',3],['Sewing','봉제',14],['Finishing & QC','완성·검품',5],['Packing & shipping','포장·출고',3]]}}
+function calendar(){const c=S.cal,end=pd(c.d);if(!end){$('caT').innerHTML='';return}const today=new Date();today.setHours(0,0,0,0);
+ let e=new Date(end);const rows=[];for(let i=c.s.length-1;i>=0;i--){const st=new Date(e);st.setDate(st.getDate()-(n(c.s[i][2])||0));rows.unshift([i,st,new Date(e)]);e=st}
+ const t0=rows[0][1],span=Math.max(1,(end-t0)/864e5);
+ $('caT').innerHTML=`<thead><tr><th>Step</th><th>단계</th><th>Days</th><th>Start</th><th>End</th><th style="min-width:180px">Timeline</th></tr></thead><tbody>${rows.map(([i,st,en])=>{const late=st<today;return`<tr><td><b>${esc(c.s[i][0])}</b></td><td>${esc(c.s[i][1])}</td><td><input data-cd="${i}" value="${c.s[i][2]}" inputmode="numeric" aria-label="Days" style="width:4em"></td><td class="${late?'bad':''}">${fmt(st)}</td><td>${fmt(en)}</td><td><div style="position:relative;height:10px;background:var(--pan)"><i style="position:absolute;inset-block:0;left:${(st-t0)/864e5/span*100}%;width:${Math.max(1,(en-st)/864e5/span*100)}%;background:${late?'var(--r)':'var(--ink)'}"></i></div></td></tr>`}).join('')}<tr><td colspan="3"><b>Delivery (납기)</b></td><td colspan="3"><b>${fmt(end)}</b> · start by ${fmt(t0)}${t0<today?' <span class="bad">(already late)</span>':''}</td></tr></tbody>`}
+$('caD').value=S.cal.d;$('caD').addEventListener('change',()=>{S.cal.d=$('caD').value;save();calendar()});
+$('caT').addEventListener('change',e=>{const t=e.target;if(t.dataset.cd==null)return;S.cal.s[t.dataset.cd][2]=t.value;save();calendar()});
+/* ---------- defect log ---------- */
+const DT=[['Open seam','터짐'],['Skipped stitch','땀 뜀'],['Puckering','울음'],['Stain','오염'],['Shade difference','이색'],['Out of measurement','치수 불량'],['Fabric flaw','원단 불량 (기스)'],['Loose threads','실밥'],['Other','기타']];
+if(!S.dl)S.dl={n:'',r:[]};
+function dsum(){const N=n(S.dl.n),q=S.dl.r.reduce((a,r)=>a+(n(r[3])||0),0),by={};S.dl.r.forEach(r=>by[r[2]]=(by[r[2]]||0)+(n(r[3])||0));const top=Object.entries(by).sort((a,b)=>b[1]-a[1])[0];
+ $('dlSum').innerHTML=[['Defects',q],['Pass rate',N?f1(Math.max(0,(1-q/N)*100))+'%':'–'],['Most common',top?DT[top[0]][0]+' · '+top[1]:'–']].map(([l,v])=>`<div><small>${l}</small><br><b>${v}</b></div>`).join('')}
+function dlog(){$('dlN').value=S.dl.n;$('dlT').innerHTML=S.dl.r.length?`<thead><tr><th>Date</th><th>Area / point</th><th>Type</th><th>Qty</th><th>Note</th><th>Photo</th><th></th></tr></thead><tbody>${S.dl.r.map((r,i)=>`<tr><td><input type="date" data-dr="${i}-0" value="${esc(r[0])}" style="width:10em" aria-label="Date"></td><td><input data-dr="${i}-1" value="${esc(r[1])}" style="min-width:8em" aria-label="Area"></td><td><select data-dr="${i}-2" aria-label="Type" style="min-width:10em">${DT.map((d,k)=>`<option value="${k}"${+r[2]===k?' selected':''}>${d[0]} · ${d[1]}</option>`).join('')}</select></td><td><input data-dr="${i}-3" value="${esc(r[3])}" inputmode="numeric" style="width:4em" aria-label="Qty"></td><td><input data-dr="${i}-4" value="${esc(r[4])}" style="min-width:10em" aria-label="Note"></td><td>${r[5]?`<img src="${r[5]}" alt="Defect photo" style="width:56px;height:56px;object-fit:cover;display:block">`:''}<label class="btn" style="display:inline-flex;align-items:center;font-size:14px;margin:4px 0 0;cursor:pointer">${r[5]?'Replace':'Add'}<input type="file" accept="image/*" data-dph="${i}" hidden></label></td><td><button class="btn" data-ddel="${i}" aria-label="Remove defect" style="border:0;color:var(--mut)">×</button></td></tr>`).join('')}</tbody>`:'<tbody><tr><td class="mut">No defects logged for this style.</td></tr></tbody>';dsum()}
+$('dlIn').addEventListener('input',e=>{const t=e.target;if(t.id==='dlN')S.dl.n=t.value;else if(t.dataset.dr){const[i,c]=t.dataset.dr.split('-');S.dl.r[i][c]=t.value}else return;save();dsum()});
+$('dlIn').addEventListener('click',e=>{const d=e.target.closest('[data-ddel]');if(d){S.dl.r.splice(+d.dataset.ddel,1);save();dlog()}if(e.target.id==='dlAdd'){S.dl.r.unshift([iso(new Date()),'',0,1,'','']);save();dlog()}});
+$('dlIn').addEventListener('change',e=>{const t=e.target;if(t.dataset.dph==null||!t.files[0])return;const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,320/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.dl.r[t.dataset.dph][5]=c.toDataURL('image/jpeg',.7);try{localStorage.setItem(K,JSON.stringify(S));dlog()}catch(err){S.dl.r[t.dataset.dph][5]='';alertBox('Photo storage is full in this browser. Export a backup and remove old photos.')}};im.src=fr.result};fr.readAsDataURL(t.files[0])});
+const alertBox=m=>{$('dlSum').insertAdjacentHTML('afterend',`<p class="warn">${esc(m)}</p>`)};
+
+/* ---------- construction reference ---------- */
+const F='stroke="var(--ink)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"',ST='stroke="var(--r)" stroke-width="1.6" stroke-dasharray="3 2" fill="none"';
+const CR={
+seam:[['Plain seam, pressed open','가름솔','와리 (割り)','Smooth, flat result; standard for wovens and tailoring.',`<path d="M10,30 H70 V40 H46" ${F}/><path d="M130,30 H70 V40 H94" ${F}/><path d="M70,24 V46" ${ST}/>`],
+['Seam pressed to one side','뉨솔','가다오시 (片倒し)','Quick and strong; allowances often overlocked together.',`<path d="M10,30 H70 V36 H94" ${F}/><path d="M130,30 H72 V42 H94" ${F}/><path d="M70,24 V46" ${ST}/>`],
+['Overlocked seam','오버록 처리','오바','Edges finished with overlock; the default for knits and casual wear.',`<path d="M10,30 H70 V36 H90" ${F}/><path d="M130,30 H72 V42 H90" ${F}/><path d="M70,24 V46" ${ST}/><path d="M88,32 l4,4 l-4,4 l4,4 l-4,4" stroke="var(--r)" stroke-width="1.6" fill="none"/>`],
+['French seam','통솔','','Raw edges enclosed; for sheers and fine blouses.',`<path d="M10,30 H70" ${F}/><path d="M130,30 H70" ${F}/><path d="M70,30 V48 H92 Q98,43 92,38 H76" ${F}/><path d="M73,26 V50 M88,34 V50" ${ST}/>`],
+['Flat-felled seam','쌈솔','','Two rows of stitching, very strong; shirts and jeans.',`<path d="M10,30 H92 Q97,33 92,36 H64" ${F}/><path d="M130,36 H68 Q63,33 68,30" ${F}/><path d="M66,24 V42 M89,24 V42" ${ST}/>`],
+['Bound seam','바인딩 처리','','Allowance edges wrapped in bias tape; unlined jackets.',`<path d="M10,30 H70 V36 H90" ${F}/><path d="M130,30 H72 V42 H90" ${F}/><path d="M84,32 H98 Q103,39 98,46 H84" stroke="var(--mut)" stroke-width="3" fill="none"/><path d="M70,24 V48 M92,30 V48" ${ST}/>`]],
+hem:[['Double-fold hem','말아박기','미쓰마끼 (三つ巻)','Edge turned twice and stitched; shirts and light wovens.',`<path d="M10,30 H110 Q116,34 110,38 H88 Q84,41 88,44 H104" ${F}/><path d="M96,24 V48" ${ST}/>`],
+['Blind hem','공그르기','마쯔리 · 스쿠이','Almost invisible from the right side; skirts, trousers, coats.',`<path d="M10,30 H110 Q116,36 110,42 H66" ${F}/><path d="M72,42 L76,31 L80,42 M88,42 L92,31 L96,42" stroke="var(--r)" stroke-width="1.4" fill="none"/>`],
+['Coverstitch hem','삼봉 처리','삼봉 · 이봉','Twin or triple needle with a looper underneath; knit hems.',`<path d="M10,30 H110 Q116,34 110,38 H80" ${F}/><path d="M88,24 V42 M98,24 V42" ${ST}/><path d="M84,44 l4,-3 l4,3 l4,-3 l4,3 l4,-3" stroke="var(--r)" stroke-width="1.4" fill="none"/>`],
+['Faced hem','안단 처리','미까에시','A separate facing piece; for curved hems and heavy fabrics.',`<path d="M10,30 H112" ${F}/><path d="M112,30 Q118,35 112,40 H58" stroke="var(--mut)" stroke-width="3" fill="none"/><path d="M64,26 V44" ${ST}/>`]],
+pocket:[['Patch pocket','패치 포켓 · 붙임주머니','','Sewn onto the outside; casual shirts, jackets, workwear.',`<rect x="40" y="14" width="60" height="62" rx="2" fill="var(--pan)" ${F}/><path d="M44,28 H96 M44,28 V72 H96 V28" ${ST}/>`],
+['Welt pocket','입술주머니','','A slit finished with one or two lips; tailored jackets and trousers.',`<rect x="25" y="34" width="90" height="12" fill="var(--pan)" ${F}/><path d="M25,40 H115" stroke="var(--ink)" stroke-width="1.5"/><path d="M28,30 V50 M112,30 V50" stroke="var(--r)" stroke-width="3"/><path d="M30,46 V76 H110 V46" stroke="var(--mut)" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>`],
+['Side-seam pocket','옆선 주머니','','Opening hidden in the side seam; dresses, skirts, trousers.',`<path d="M70,6 V84" ${F}/><path d="M66,26 H74 M66,62 H74" stroke="var(--r)" stroke-width="3"/><path d="M70,26 Q30,30 34,70 Q50,80 70,62" stroke="var(--mut)" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>`],
+['Slant pocket','사선 주머니','','Angled opening from waistband to side; chinos and jeans.',`<path d="M20,10 H120 M120,10 V84" ${F}/><path d="M78,10 Q86,40 120,48" ${F}/><path d="M82,12 Q90,38 118,44" ${ST}/><path d="M74,10 Q70,60 100,76 L120,72" stroke="var(--mut)" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>`]]};
+if(!S.crk)S.crk='seam';
+$('crSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.crk=b.dataset.v;save();cref()};
+function cref(){document.querySelectorAll('#crSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.crk));const h=S.crk==='pocket'?90:70;
+ $('crG').innerHTML=CR[S.crk].map(c=>`<figure style="margin:0"><div style="background:var(--pan);padding:8px"><svg viewBox="0 0 140 ${h}" width="100%" role="img" aria-label="${c[0]}">${c[4]}</svg></div><figcaption style="margin-top:8px"><b>${c[0]}</b><br>${c[1]}${c[2]?` <span style="color:var(--r)">${c[2]}</span>`:''}<br><span class="mut" style="font-size:14px">${c[3]}</span></figcaption></figure>`).join('')}
+/* ---------- trim library ---------- */
+const TTY=['Button','Zipper','Eyelet','Snap','Rivet','Cord / tape','Label','Other'];
+if(!S.trims){S.trims=[{id:1,t:'Button',s:'Supplier A',c:'BT-15',z:'15',f:'Horn, dark brown',p:'120',m:'1000',n:''},{id:2,t:'Zipper',s:'Supplier B',c:'ZP-5C',z:'5',f:'Coil, black, 18 cm',p:'450',m:'500',n:''},{id:3,t:'Label',s:'Supplier C',c:'LB-M01',z:'',f:'Woven main label',p:'90',m:'2000',n:''}];S.trimSample=1}
+if(!S.bom)S.bom={};
+function trims(){const cur=$('cur')?.value||'';$('trT').innerHTML=`<thead><tr><th>Type</th><th>Supplier</th><th>Code</th><th>Size</th><th>Colour / finish</th><th>Unit price</th><th>MOQ</th><th>Qty / garment</th><th></th></tr></thead><tbody>${S.trims.map((t,i)=>`<tr><td><select data-tm="${i}-t" aria-label="Type" style="min-width:8.5em">${TTY.map(x=>`<option${x===t.t?' selected':''}>${x}</option>`).join('')}</select></td>${['s','c','z','f','p','m'].map(k=>`<td><input data-tm="${i}-${k}" value="${esc(t[k])}" aria-label="${k}" style="${k==='f'||k==='s'?'min-width:9em':'width:5.5em'}"${'zpm'.includes(k)?' inputmode="decimal"':''}></td>`).join('')}<td><input data-tq="${t.id}" value="${esc(S.bom[t.id]||'')}" inputmode="decimal" aria-label="Quantity per garment" style="width:4.5em"></td><td style="white-space:nowrap">${['Button','Zipper','Eyelet','Snap','Rivet','Cord / tape'].includes(t.t)?`<button class="btn" data-tv="${i}">View</button>`:''}<button class="btn" data-tdel="${i}" aria-label="Remove trim" style="border:0;color:var(--mut)">×</button></td></tr>`).join('')}</tbody>`;trSum()}
+function trSum(){const tot=S.trims.reduce((a,t)=>a+(n(S.bom[t.id])||0)*(n(t.p)||0),0);$('trSum').innerHTML=`Trims per garment: <b>${($('cur')?.value||'')+Math.round(tot*100)/100}</b>`;$('trNote').textContent=S.trimSample?'Sample trims; replace with your own suppliers.':'';return tot}
+$('trIn').addEventListener('input',e=>{const t=e.target;if(t.dataset.tm){const[i,k]=t.dataset.tm.split('-');S.trims[i][k]=t.value;S.trimSample=0}else if(t.dataset.tq){S.bom[t.dataset.tq]=t.value}else return;save();trSum()});
+$('trIn').addEventListener('change',e=>{if(e.target.dataset.tm?.endsWith('-t'))trims()});
+$('trIn').addEventListener('click',e=>{const t=e.target;if(t.id==='trAdd'){S.trims.push({id:Date.now(),t:'Button',s:'',c:'',z:'',f:'',p:'',m:'',n:''});S.trimSample=0;save();trims()}
+ if(t.id==='trUse'){$('tr').value=Math.round(trSum()*100)/100;S.tr=$('tr').value;save();cost();flash(t,'Sent')}
+ const d=t.closest('[data-tdel]');if(d){const x=S.trims.splice(+d.dataset.tdel,1)[0];delete S.bom[x.id];save();trims()}
+ const v=t.closest('[data-tv]');if(v){const x=S.trims[+v.dataset.tv],z=n(x.z);const map={Button:'b4',Zipper:'zp',Eyelet:'ey',Snap:'sn',Rivet:'rv','Cord / tape':'bd'};S.tt=map[x.t];
+  if(z>0){if(S.tt==='zp')S.zs=[3,5,8,10].reduce((a,b)=>Math.abs(b-z)<Math.abs(a-z)?b:a);else if(S.tt==='bd')S.bw=z;else{S.td=z;if(S.tt==='ey'&&!(S.ti<z))S.ti=z/2}}save();tsz();$('stage').scrollIntoView({block:'center',behavior:'smooth'})}});
+
+/* ---------- styles ---------- */
+const stMsg=m=>{$('stMsg').textContent=m;$('stMsg').hidden=!m};
+function stBar(){const ids=Object.keys(S.styles);$('stSel').innerHTML=ids.map(id=>{const x=S.styles[id];return`<option value="${id}">${esc(x.no||'Untitled')}${x.nm?' · '+esc(x.nm):''}</option>`}).join('');$('stSel').value=S.sid;const c=S.styles[S.sid];$('stNo').value=c.no||'';$('stNm').value=c.nm||'';$('stSe').value=c.se||'';$('stDel').disabled=ids.length<2}
+const stash=()=>{const c=S.styles[S.sid],d={};SKEYS.forEach(k=>{if(S[k]!==undefined)d[k]=S[k];delete S[k]});c.d=d};
+function stGo(id,data){stash();const nx=S.styles[id];if(data)nx.d=data;Object.assign(S,nx.d||{});delete nx.d;S.sid=id;save();try{location.reload()}catch(e){stMsg('Please reload the page to open this style.')}}
+$('stSel').addEventListener('change',()=>{if($('stSel').value!==S.sid)stGo($('stSel').value)});
+['stNo','stNm','stSe'].forEach(id=>$(id).addEventListener('input',()=>{S.styles[S.sid][{stNo:'no',stNm:'nm',stSe:'se'}[id]]=$(id).value;save();const o=$('stSel').selectedOptions[0];if(o){const c=S.styles[S.sid];o.textContent=(c.no||'Untitled')+(c.nm?' · '+c.nm:'')}}));
+$('stNew').onclick=()=>{const id='s'+Date.now();S.styles[id]={no:'Style '+(Object.keys(S.styles).length+1),nm:'',se:S.styles[S.sid].se||''};stGo(id,{})};
+$('stDup').onclick=()=>{const id='s'+Date.now(),d={};SKEYS.forEach(k=>{if(S[k]!==undefined)d[k]=JSON.parse(JSON.stringify(S[k]))});const c=S.styles[S.sid];S.styles[id]={no:(c.no||'Style')+' copy',nm:c.nm,se:c.se};stGo(id,d)};
+$('stDel').onclick=()=>{const b=$('stDel');if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='Tap again to delete';setTimeout(()=>{b.dataset.arm='';b.textContent='Delete'},3000);return}const ids=Object.keys(S.styles).filter(x=>x!==S.sid);if(!ids.length)return;SKEYS.forEach(k=>delete S[k]);delete S.styles[S.sid];const nx=S.styles[ids[0]];Object.assign(S,nx.d||{});delete nx.d;S.sid=ids[0];save();try{location.reload()}catch(e){stMsg('Please reload the page.')}};
+/* ---------- export / import / print ---------- */
+const exMsg=m=>{$('exMsg').textContent=m};
+let DL=null;(async()=>{try{DL=await window.claude?.use?.('downloads')}catch(e){DL=null}})();
+(async()=>{try{const dk=await window.claude?.use?.('desktop');const st=await dk?.install?.state?.();if(st==='available'){$('dkInst').hidden=false;$('dkInst').onclick=async()=>{try{await dk.install.request()}catch(e){exMsg('Install was not completed.')}}}else if(st==='installed'&&dk.install.open){$('dkInst').hidden=false;$('dkInst').textContent='Open desktop app';$('dkInst').onclick=()=>dk.install.open()}}catch(e){}})();
+const stamp=()=>{const d=new Date();return`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`};
+const fname=x=>String(x||'style').replace(/[^\p{L}\p{N} ._-]/gu,'').trim()||'style';
+async function give(filename,data,btn,fallback){if(!DL){if(fallback){copyText(btn,fallback);exMsg('Downloads are not available here, so the content was copied to the clipboard instead.')}else exMsg('Downloads are not available in this view. Open the page on claude.ai in a browser.');return}
+ try{await DL.save({filename,data});exMsg('Saved '+filename)}catch(e){exMsg(e?.code==='declined'?'Download cancelled.':e?.code==='host_unavailable'?'This app cannot save files; open the page in a browser or on a computer.':'Could not save the file ('+(e?.code||'error')+').')}}
+$('exJson').onclick=e=>{stash();const out=JSON.stringify({app:'atelier-sizing-kit',v:1,data:S});const c=S.styles[S.sid];Object.assign(S,c.d||{});delete c.d;give(`atelier-kit-backup-${stamp()}.json`,out,e.currentTarget,out)};
+let pending=null;
+$('imJson').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const fr=new FileReader();fr.onload=()=>{try{const j=JSON.parse(fr.result);if(j.app!=='atelier-sizing-kit'||!j.data)throw 0;pending=j.data;$('imTxt').textContent=`Replace everything in this browser with the backup "${f.name}" (${Object.keys(j.data.styles||{}).length||1} styles)?`;$('imAsk').hidden=false}catch(err){exMsg('That file is not an Atelier sizing kit backup.')}};fr.readAsText(f);e.target.value=''});
+$('imYes').onclick=()=>{if(!pending)return;S=pending;const c=S.styles?.[S.sid];if(c?.d){Object.assign(S,c.d);delete c.d}save();try{location.reload()}catch(e){exMsg('Imported. Please reload the page.')}};
+$('imNo').onclick=()=>{pending=null;$('imAsk').hidden=true};
+const specRows=()=>{const R=spRows();return[['','Point of measure','측정부위','Tol ±',...SZ],...R.map((r,j)=>[String.fromCharCode(65+j),r[0],r[1],r[4],...SZ.map((z,i)=>f1(spVal(r,i)))])]};
+$('exCsv').onclick=e=>{const c=S.styles[S.sid],q=v=>/[",\n]/.test(v)?'"'+String(v).replace(/"/g,'""')+'"':v,csv='﻿'+specRows().map(r=>r.map(x=>q(String(x))).join(',')).join('\n');give(`${fname(c.no)} spec sheet.csv`,csv,e.currentTarget,csv.slice(1))};
+$('exHtml').onclick=e=>{const c=S.styles[S.sid],t=$('spT').value,R=specRows(),cur=$('cur').value,trT=S.trims.filter(x=>n(S.bom[x.id])>0);
+ const tbl=(rows,head=true)=>`<table>${rows.map((r,i)=>`<tr>${r.map(x=>i===0&&head?`<th>${esc(x)}</th>`:`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table>`;
+ const co=[...document.querySelectorAll('#coOut > div')].map(d=>[d.querySelector('small').textContent,d.querySelector('b').textContent]);
+ const doc=`<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>${esc(c.no)} style sheet</title><style>body{font:13px/1.45 -apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#111;margin:28px;max-width:1000px}h1{font-size:26px;margin:0}h2{font-size:15px;margin:22px 0 8px;border-bottom:1.5px solid #111;padding-bottom:4px}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:5px 6px;text-align:left}th{color:#555;font-weight:500}.top{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:start}.meta td{border:0;padding:2px 8px 2px 0}pre{font:inherit;white-space:pre-wrap;margin:0}@media print{body{margin:12mm}h2{break-after:avoid}table{break-inside:auto}}</style></head><body>
+<h1>${esc(c.no||'Style')}${c.nm?' · '+esc(c.nm):''}</h1><table class="meta"><tr><td>Season</td><td>${esc(c.se||'—')}</td><td>Garment</td><td>${esc(SPEC[t][0])}</td><td>Base size</td><td>${SZ[+$('spB').value]}</td><td>Fabric</td><td>${esc($('fabN').value||'—')}</td><td>Date</td><td>${fmt(new Date())}</td></tr></table>
+<h2>Spec sheet (cm)</h2><div class="top"><div>${flatSvg(t,spRows(),true)}</div><div>${tbl(R)}</div></div>
+${trT.length?`<h2>Trims (BOM)</h2>${tbl([['Type','Supplier','Code','Size','Colour / finish','Qty'],...trT.map(x=>[x.t,x.s,x.c,x.z,x.f,S.bom[x.id]])])}`:''}
+<h2>Care label</h2><pre>${esc($('clOut').dataset.txt||'')}</pre>
+<h2>Costing</h2>${tbl([['Item','Value'],...co])}
+<h2>Production calendar</h2>${tbl([['Step','단계','Days'],...S.cal.s.map(x=>[x[0],x[1],x[2]]),['Delivery (납기)','',S.cal.d]])}
+</body></html>`;
+ give(`${fname(c.no)} style sheet.html`,doc,e.currentTarget,null)};
+
+/* ---------- trim roll calculator ---------- */
+if(!S.rolls)S.rolls={u:S.ord?.q||300,x:true,p:10,r:[['Waist elastic 30 mm',50,72],['Drawstring cord',100,130],['Hanger loop tape',200,16]]};
+const RL=()=>S.rolls;
+function rollRow(r){const L=n(r[1])*100,u=n(r[2]),U=n(RL().u)||0,a=RL().x?(n(RL().p)||0):0,per=L&&u?Math.floor(L/u):0,need=U*u/100*(1+a/100),rolls=per?Math.ceil(U*(1+a/100)/per):0;return{per,need,rolls,left:per?per*rolls-Math.ceil(U*(1+a/100)):0}}
+function rolls(){const R=RL();$('rlU').value=R.u;$('rlX').checked=!!R.x;$('rlP').value=R.p;$('rlP').disabled=!R.x;
+ $('rlT').innerHTML=`<thead><tr><th>Trim</th><th>Roll length (m)</th><th>Per garment (cm)</th><th>Garments / roll</th><th>Total needed</th><th>Rolls to order</th><th></th></tr></thead><tbody>${R.r.map((r,i)=>{const o=rollRow(r);return`<tr><td><input data-rl="${i}-0" value="${esc(r[0])}" aria-label="Trim" style="min-width:11em"></td><td><input data-rl="${i}-1" value="${esc(r[1])}" inputmode="decimal" aria-label="Roll length" style="width:5em"></td><td><input data-rl="${i}-2" value="${esc(r[2])}" inputmode="decimal" aria-label="Per garment" style="width:5em"></td><td id="rlp${i}">${o.per||'–'}</td><td id="rln${i}">${f1(o.need)} m</td><td id="rlr${i}"><b>${o.rolls||'–'}</b></td><td><button class="btn" data-rldel="${i}" aria-label="Remove trim" style="border:0;color:var(--mut)">×</button></td></tr>`}).join('')}</tbody>`}
+function rollCells(){RL().r.forEach((r,i)=>{const o=rollRow(r);$('rlp'+i).textContent=o.per||'–';$('rln'+i).textContent=f1(o.need)+' m';$('rlr'+i).innerHTML=`<b>${o.rolls||'–'}</b>`})}
+$('rlIn').addEventListener('input',e=>{const t=e.target,R=RL();if(t.id==='rlU')R.u=t.value;else if(t.id==='rlP')R.p=t.value;else if(t.id==='rlX'){R.x=t.checked;$('rlP').disabled=!R.x}else if(t.dataset.rl){const[i,c]=t.dataset.rl.split('-');R.r[i][c]=t.value}else return;save();rollCells()});
+$('rlIn').addEventListener('click',e=>{const t=e.target,R=RL();if(t.id==='rlAdd'){R.r.push(['New trim','','']);save();rolls()}if(t.id==='rlSync'){R.u=n(O().q)||0;save();rolls()}const d=t.closest('[data-rldel]');if(d){R.r.splice(+d.dataset.rldel,1);save();rolls()}});
+
+/* ---------- in-tab jump bar ---------- */
+const JO=[];
+function jumps(){document.querySelectorAll('section.sec').forEach(sec=>{const hd=c=>c.querySelector(':scope > h3')||c.querySelector(':scope > summary');const cards=[...sec.querySelectorAll('.card')].filter(c=>hd(c)&&!c.closest('[hidden]:not(section)'));if(cards.length<3)return;
+ const w=sec.querySelector('.wrap'),intro=w.querySelector(':scope > p'),bar=document.createElement('nav');bar.className='jump';bar.setAttribute('aria-label','On this tab');
+ bar.innerHTML='<span>On this tab</span>'+cards.map((c,i)=>{c.id=c.id||sec.id+'-'+i;return`<button data-j="${c.id}">${esc((hd(c).tagName==='SUMMARY'?hd(c).childNodes[0].textContent:hd(c).textContent).replace(/\s+/g,' ').trim())}</button>`}).join('');
+ (intro||w.firstElementChild).after(bar);
+ bar.addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(!b)return;document.getElementById(b.dataset.j).scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){bar.querySelectorAll('button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.j===en.target.id));const cur=bar.querySelector('[aria-current]');if(cur)bar.scrollTo({left:Math.max(0,cur.offsetLeft-140),behavior:'auto'})}})},{rootMargin:'-90px 0px -60% 0px'});cards.forEach(c=>io.observe(c));JO.push(io)})}
+
+/* ---------- image colour picker ---------- */
+const hex=(r,g,b)=>'#'+[r,g,b].map(v=>Math.round(v).toString(16).padStart(2,'0')).join('').toUpperCase();
+const rgbOf=h=>{const m=/^#?([0-9a-f]{6})$/i.exec(h||'');if(!m)return null;const v=parseInt(m[1],16);return[v>>16&255,v>>8&255,v&255]};
+function cmyk(r,g,b){const R=r/255,G=g/255,B=b/255,k=1-Math.max(R,G,B);if(k>=1)return[0,0,0,100];return[(1-R-k)/(1-k),(1-G-k)/(1-k),(1-B-k)/(1-k),k].map(v=>Math.round(v*100))}
+const cmykTxt=h=>{const c=rgbOf(h);return c?'C'+cmyk(...c).join(' M').replace(/ M(\d+) M(\d+) M(\d+)$/,' M$1 Y$2 K$3'):''};
+let CP={img:null,pts:[],data:null,w:0,h:0};
+function cpSample(x,y){const c=$('cpC'),d=CP.data,W=CP.w,H=CP.h,r=Math.max(2,Math.round(W/200));let R=0,G=0,B=0,n2=0;for(let j=Math.max(0,y-r);j<=Math.min(H-1,y+r);j++)for(let i=Math.max(0,x-r);i<=Math.min(W-1,x+r);i++){const o=(j*W+i)*4;R+=d[o];G+=d[o+1];B+=d[o+2];n2++}return[R/n2,G/n2,B/n2]}
+function kmeans(k){const W=CP.w,H=CP.h,st=Math.max(1,Math.floor(Math.sqrt(W*H/12000))),px=[];for(let y=0;y<H;y+=st)for(let x=0;x<W;x+=st){const o=(y*W+x)*4;if(CP.data[o+3]<128)continue;px.push([CP.data[o],CP.data[o+1],CP.data[o+2],x,y])}
+ if(!px.length)return[];const d2=(a,b)=>(a[0]-b[0])**2+(a[1]-b[1])**2+(a[2]-b[2])**2;let C=[px[Math.floor(px.length/2)].slice(0,3)];
+ while(C.length<k){let best=null,bd=-1;for(let i=0;i<px.length;i+=3){const m=Math.min(...C.map(c=>d2(px[i],c)));if(m>bd){bd=m;best=px[i]}}if(!best||bd<1)break;C.push(best.slice(0,3))}
+ let A=new Array(px.length).fill(0);for(let it=0;it<12;it++){px.forEach((p,i)=>{let bi=0,bd=Infinity;C.forEach((c,j)=>{const v=d2(p,c);if(v<bd){bd=v;bi=j}});A[i]=bi});C=C.map((c,j)=>{let s0=0,s1=0,s2=0,m=0;px.forEach((p,i)=>{if(A[i]===j){s0+=p[0];s1+=p[1];s2+=p[2];m++}});return m?[s0/m,s1/m,s2/m]:c})}
+ const cnt=C.map((_,j)=>A.filter(a=>a===j).length);
+ return C.map((c,j)=>{let bp=null,bd=Infinity;px.forEach((p,i)=>{if(A[i]===j){const v=d2(p,c);if(v<bd){bd=v;bp=p}}});return{x:bp?bp[3]:W/2,y:bp?bp[4]:H/2,n:cnt[j]}}).filter(p=>p.n).sort((a,b)=>b.n-a.n)}
+function cpDraw(){const w=$('cpWrap');w.querySelectorAll('.cpm').forEach(m=>m.remove());
+ CP.pts.forEach((p,i)=>{const c=cpSample(Math.round(p.x),Math.round(p.y)),h=hex(...c);p.hex=h;const m=document.createElement('div');m.className='cpm';m.tabIndex=0;m.setAttribute('role','slider');m.setAttribute('aria-label','Colour point '+(i+1)+', '+h+'. Use arrow keys to move.');m.style.left=(p.x/CP.w*100)+'%';m.style.top=(p.y/CP.h*100)+'%';m.style.background=h;m.innerHTML=`<b>${i+1}</b>`;m.dataset.i=i;w.appendChild(m)});cpList()}
+function cpList(){$('cpS').innerHTML=CP.pts.map((p,i)=>{const c=rgbOf(p.hex),k=cmyk(...c);return`<div><div class="sw" style="background:${p.hex}"></div><div class="tx"><b>${i+1} · ${p.hex}</b><br>RGB ${c.map(Math.round).join(', ')}<br>CMYK ${k.join(' / ')}<br><button class="btn" data-cpa="${i}" style="min-height:36px;margin-top:6px;font-size:14px">Add to board</button></div></div>`}).join('');$('cpAll').disabled=!CP.pts.length}
+function cpMove(i,x,y){const p=CP.pts[i];p.x=Math.max(0,Math.min(CP.w-1,x));p.y=Math.max(0,Math.min(CP.h-1,y));const c=cpSample(Math.round(p.x),Math.round(p.y));p.hex=hex(...c);const m=$('cpWrap').querySelector(`.cpm[data-i="${i}"]`);m.style.left=(p.x/CP.w*100)+'%';m.style.top=(p.y/CP.h*100)+'%';m.style.background=p.hex;m.setAttribute('aria-label','Colour point '+(i+1)+', '+p.hex+'. Use arrow keys to move.')}
+function cpRun(){if(!CP.data)return;CP.pts=kmeans(+$('cpN').value);cpDraw()}
+$('cpF').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const url=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=$('cpC');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0,c.width,c.height);CP.w=c.width;CP.h=c.height;CP.data=x.getImageData(0,0,c.width,c.height).data;URL.revokeObjectURL(url);$('cpWrap').hidden=false;cpRun()};im.onerror=()=>{$('cpS').innerHTML='<p class="warn">That image could not be opened. Try a JPEG or PNG.</p>'};im.src=url;e.target.value=''});
+$('cpN').addEventListener('change',cpRun);
+let drag=null;
+$('cpWrap').addEventListener('pointerdown',e=>{const m=e.target.closest('.cpm');if(!m)return;e.preventDefault();drag=+m.dataset.i;m.setPointerCapture(e.pointerId);m.style.cursor='grabbing'});
+let raf=0;window.addEventListener('pointermove',e=>{if(drag==null)return;const r=$('cpC').getBoundingClientRect();cpMove(drag,(e.clientX-r.left)/r.width*CP.w,(e.clientY-r.top)/r.height*CP.h);if(!raf)raf=requestAnimationFrame(()=>{raf=0;cpList()})});
+const endDrag=e=>{if(drag==null)return;const m=e.target.closest?.('.cpm');if(m)m.style.cursor='grab';drag=null;cpList()};
+window.addEventListener('pointerup',endDrag);window.addEventListener('pointercancel',endDrag);
+$('cpWrap').addEventListener('keydown',e=>{const m=e.target.closest('.cpm');if(!m)return;const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!d)return;e.preventDefault();const i=+m.dataset.i,st=e.shiftKey?20:4;cpMove(i,CP.pts[i].x+d[0]*st,CP.pts[i].y+d[1]*st);cpList();m.focus()});
+const cpAdd=p=>{S.cols.push(['Colour '+(S.cols.length+1),p.hex.toLowerCase(),'']);S.colsEdited=1};
+$('cpS').addEventListener('click',e=>{const b=e.target.closest('[data-cpa]');if(!b)return;cpAdd(CP.pts[+b.dataset.cpa]);save();cboard();flash(b,'Added')});
+$('cpAll').onclick=e=>{CP.pts.forEach(cpAdd);save();cboard();flash(e.currentTarget,'Added')};
+
+/* ---------- colour mode ---------- */
+const MOON='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',SUN='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+const isDark=()=>{const m=getComputedStyle(document.body).backgroundColor.match(/\d+/g);return m?(+m[0]+ +m[1]+ +m[2])<300:false};
+function theme(){const t=S.theme;document.documentElement.style.colorScheme=t==='light'||t==='dark'?t:'';const d=isDark();$('thBtn').innerHTML=(d?SUN:MOON)+(d?'Light mode':'Dark mode');$('thBtn').setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}
+$('thBtn').onclick=()=>{S.theme=isDark()?'light':'dark';save();theme();if(CP.data)cpDraw()};
+
+/* ---------- true size ---------- */
+const TT=[['b4','4-hole button'],['b2','2-hole button'],['sh','Shank button'],['ey','Eyelet'],['sn','Snap'],['rv','Rivet'],['zp','Zipper'],['bd','Cord & tape'],['st','Stitches']];
+const RV=[6,7,8,9,10,12];
+const ZT={3:[4.3,25,2.2],5:[5.8,30,3],8:[7.5,33,3.8],10:[9.2,36,4.5]};
+const ZL=[10,12,15,18,20,23,25,30,35,40,45,50,55,60,65,70,75,80];
+const BK={cord:['Cord',[2,3,4,5,6,8,10]],el:['Flat elastic',[5,7,10,15,20,25,30,40]],tp:['Twill tape',[6,10,12,15,20,25]]};
+const SPN=[8,10,12,14,16];
+const ZK={coil:'Coil',metal:'Metal',inv:'Invisible'};
+if(!S.zs)S.zs=5;if(!S.zk)S.zk='coil';if(!S.zo)S.zo=18;if(!S.bk)S.bk='el';if(!S.bw)S.bw=10;if(!S.s3)S.s3=12;
+const BM=[9,10,11.5,12.5,14,15,18,20,23,25,28,34];
+const EY=[[3,7],[4,9],[5,10],[6,12],[8,15],[10,18],[12,22]];
+const SN=[8,10,12.5,15,18];
+const ppm=()=>S.ppm||96/25.4;
+let GID=0,xT=null;
+const fin=()=>(FIN.find(f=>f[0]===S.ef)||FIN[0])[1];
+const FIN=[['Silver','#c4c7cc'],['Gold','#cfa944'],['Antique brass','#8a6a3c'],['Gunmetal','#4b4e54'],['Black','#1c1c1c'],['Rose gold','#c99484'],['White','#efefec']];
+if(!S.ef)S.ef='Silver';if(!S.rp)S.rp='rolled';
+$('finChips').innerHTML=FIN.map(f=>`<button data-f="${f[0]}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${f[1]};border:1px solid var(--hair);vertical-align:-2px;margin-right:8px"></span>${f[0]}</button>`).join('');
+$('finChips').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.ef=b.dataset.f;save();tsz()};
+$('rpSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.rp=b.dataset.v;save();tsz()};
+if(!S.tt)S.tt='b4';if(!S.td)S.td=15;if(!S.ti)S.ti=5;
+$('tSeg').innerHTML=TT.map(t=>`<button data-t="${t[0]}">${t[1]}</button>`).join('');
+function shape(t,d,inn){const r=d/2,st='stroke="var(--ink)" stroke-width="1.2" vector-effect="non-scaling-stroke"',px=d*ppm();let g='';
+ if(t[0]==='b'||t==='sh'){g=`<circle r="${r*.97}" fill="var(--pan)" ${st}/><circle r="${r*.72}" fill="none" stroke="var(--mut)" stroke-width="1" vector-effect="non-scaling-stroke"/>`;const h=r*.11,o=r*.22;
+  if(t==='b4')g+=[[-o,-o],[o,-o],[-o,o],[o,o]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${h}" fill="var(--bg)" ${st}/>`).join('');
+  if(t==='b2')g+=[-o,o].map(x=>`<circle cx="${x}" r="${h}" fill="var(--bg)" ${st}/>`).join('');
+  if(t==='sh')g+=`<circle r="${r*.45}" fill="none" stroke="var(--mut)" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="2 2"/>`}
+ if(t==='ey'){const F=(FIN.find(f=>f[0]===S.ef)||FIN[0])[1],ro=r*.97,ri=inn/2,id='g'+(++GID),pf=S.rp||'rolled',hole=`<circle r="${ri}" fill="var(--bg)" ${st}/>`;
+  const ring=`M${-ro} 0a${ro} ${ro} 0 1 0 ${ro*2} 0a${ro} ${ro} 0 1 0 ${-ro*2} 0M${-ri} 0a${ri} ${ri} 0 1 0 ${ri*2} 0a${ri} ${ri} 0 1 0 ${-ri*2} 0`,o0=ri/ro;
+  const grad=pf==='flat'?'':`<defs><radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${-ro*.15}" cy="${-ro*.15}" r="${ro*1.1}"><stop offset="${o0}" stop-color="${F}" stop-opacity="1"/><stop offset="${(o0+1)/2}" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="${F}"/></radialGradient></defs>`;
+  g=`${grad}<path d="${ring}" fill="${F}" fill-rule="evenodd"/>${pf==='flat'?'':`<path d="${ring}" fill="url(#${id})" fill-rule="evenodd"/>`}<path d="${ring}" fill="none" fill-rule="evenodd" ${st}/>${pf==='washer'?`<circle r="${ri+(ro-ri)*.45}" fill="none" stroke="var(--ink)" stroke-width=".8" vector-effect="non-scaling-stroke" opacity=".6"/>`:''}${hole}`}
+ if(t==='rv'){const F=fin(),id='g'+(++GID);g=`<defs><radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${-r*.3}" cy="${-r*.3}" r="${r*1.3}"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".55" stop-color="${F}" stop-opacity="0"/></radialGradient></defs><circle r="${r*.97}" fill="${F}"/><circle r="${r*.97}" fill="url(#${id})" ${st}/><circle r="${r*.16}" fill="none" stroke="var(--ink)" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".5"/>`}
+ if(t==='sn')g=`<circle r="${r*.97}" fill="${fin()}" ${st}/><circle r="${r*.55}" fill="none" ${st}/><circle r="${r*.2}" fill="var(--ink)"/>`;
+ return`<svg width="${px}" height="${px}" viewBox="${-r} ${-r} ${d} ${d}" style="display:block;overflow:visible">${g}</svg>`}
+const SW='stroke="var(--ink)" stroke-width="1" vector-effect="non-scaling-stroke"';
+function zipSvg(z,k){const[cw,tw,pi]=ZT[z],L=50,pm=ppm(),F=fin(),p=k==='coil'?pi*.6:pi;let g=`<rect x="0" y="${-tw/2}" width="${L}" height="${tw}" fill="var(--pan)" ${SW}/>`;
+ if(k==='inv')g+=`<line x1="0" x2="${L}" y1="0" y2="0" stroke="var(--ink)" stroke-width=".3"/>`;
+ else{const c=k==='metal'?F:'var(--ink)',rx=k==='coil'?p*.25:.25;for(let x=8;x<L-p;x+=p)g+=`<rect x="${x}" y="${-cw/2}" width="${p*.55}" height="${cw*.62}" rx="${rx}" fill="${c}"/><rect x="${x+p/2}" y="${-cw/2+cw*.38}" width="${p*.55}" height="${cw*.62}" rx="${rx}" fill="${c}"/>`}
+ g+=`<rect x="0.5" y="${-cw/2-1.2}" width="8" height="${cw+2.4}" rx="1.5" fill="${F}" ${SW}/><rect x="1.5" y="-1.4" width="12" height="2.8" rx="1.4" fill="${F}" ${SW}/>`;
+ return`<svg width="${L*pm}" height="${tw*pm}" viewBox="0 ${-tw/2} ${L} ${tw}" style="display:block">${g}</svg>`}
+function bandSvg(k,w){const L=60,pm=ppm(),id='c'+(++GID);let g='',lines='';
+ if(k==='cord'){for(let x=-w;x<L+w;x+=Math.max(w*.7,.8))lines+=`<line x1="${x}" y1="${-w/2}" x2="${x+w*.6}" y2="${w/2}" stroke="var(--bg)" stroke-width="${Math.max(w*.08,.15)}" opacity=".55"/>`;g=`<rect x="0" y="${-w/2}" width="${L}" height="${w}" rx="${w/2}" fill="var(--mut)"/>`}
+ else if(k==='el'){for(let y=-w/2+.6;y<w/2;y+=1)lines+=`<line x1="0" x2="${L}" y1="${y}" y2="${y}" stroke="var(--mut)" stroke-width=".18"/>`;g=`<rect x="0" y="${-w/2}" width="${L}" height="${w}" fill="var(--pan)"/>`}
+ else{for(let x=-w;x<L;x+=1)lines+=`<line x1="${x}" y1="${w/2}" x2="${x+w}" y2="${-w/2}" stroke="var(--mut)" stroke-width=".18"/>`;g=`<rect x="0" y="${-w/2}" width="${L}" height="${w}" fill="var(--pan)"/>`}
+ return`<svg width="${L*pm}" height="${Math.max(w*pm,2)}" viewBox="0 ${-w/2} ${L} ${w}" style="display:block;overflow:visible"><defs><clipPath id="${id}"><rect x="0" y="${-w/2}" width="${L}" height="${w}" rx="${k==='cord'?w/2:0}"/></clipPath></defs>${g}<g clip-path="url(#${id})">${lines}</g><rect x="0" y="${-w/2}" width="${L}" height="${w}" rx="${k==='cord'?w/2:0}" fill="none" ${SW}/></svg>`}
+function stitchSvg(nn){const L=30,pm=ppm(),sl=L/nn;let g=`<rect x="0" y="-4" width="${L}" height="8" fill="var(--pan)"/>`;for(let i=0;i<nn;i++)g+=`<line x1="${i*sl+.2}" x2="${(i+1)*sl-.2}" y1="0" y2="0" stroke="var(--ink)" stroke-width=".45" stroke-linecap="round"/>`;
+ return`<svg width="${L*pm}" height="${8*pm}" viewBox="0 -4 ${L} 8" style="display:block">${g}</svg>`}
+const drawT=(t,v,inn)=>t==='zp'?zipSvg(v,S.zk):t==='bd'?bandSvg(S.bk,v):t==='st'?stitchSvg(v):shape(t,v,inn);
+const seg2=(x,o)=>`<div class="seg" style="margin-bottom:10px">${Object.entries(o).map(([v,l])=>`<button data-x="${x}" data-v="${v}">${l}</button>`).join('')}</div>`;
+function ctl(t){if(t==='zp')return`<label>Teeth</label>${seg2('zk',ZK)}<div class="row" style="max-width:320px"><div><label for="zo">Opening length (cm)</label><input id="zo" inputmode="decimal"></div></div>`;
+ if(t==='bd')return`<label>Type</label>${seg2('bk',Object.fromEntries(Object.entries(BK).map(([k,v])=>[k,v[0]])))}<div class="row" style="max-width:320px"><div><label for="bw">Width (mm)</label><input id="bw" inputmode="decimal"></div></div>`;
+ if(t==='st')return`<div class="row" style="max-width:320px"><div><label for="s3">Stitches per 3 cm (땀수)</label><input id="s3" inputmode="decimal"></div></div>`;return''}
+$('xCtl').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(!b)return;S[b.dataset.x]=b.dataset.v;if(b.dataset.x==='bk'&&!BK[S.bk][1].includes(+S.bw))S.bw=BK[S.bk][1][2];save();tsz()});
+$('xCtl').addEventListener('input',e=>{const t=e.target;if(!['zo','bw','s3'].includes(t.id))return;const v=n(t.value);if(v>0){S[t.id]=t.id==='s3'?Math.min(Math.round(v),40):v;save();tsz()}});
+function tsz(){const t=S.tt,d=+S.td,inn=+S.ti,isB=['b4','b2','sh'].includes(t),isC=['zp','bd','st'].includes(t);
+ $('dmRow').hidden=isC;$('rimOpt').hidden=!['ey','sn','rv'].includes(t)&&!(t==='zp'&&S.zk!=='coil');$('rpW').hidden=t!=='ey';
+ if(xT!==t){xT=t;$('xCtl').innerHTML=ctl(t)}document.querySelectorAll('#xCtl [data-x]').forEach(b=>b.setAttribute('aria-pressed',String(S[b.dataset.x])===b.dataset.v));['zo','bw','s3'].forEach(id=>{if($(id)&&document.activeElement!==$(id))$(id).value=S[id]});
+ document.querySelectorAll('#tSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
+ $('einW').hidden=$('rimW').hidden=t!=='ey';if(document.activeElement!==$('rim'))$('rim').value=f2((d-inn)/2);document.querySelectorAll('#rpSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.rp));document.querySelectorAll('#finChips button').forEach(b=>b.style.borderColor=b.dataset.f===S.ef?'var(--ink)':'');$('dmL').textContent=t==='ey'?'Outer diameter (mm)':t==='sn'||t==='rv'?'Cap diameter (mm)':'Diameter (mm)';
+ if(document.activeElement!==$('dm'))$('dm').value=f2(d);if(document.activeElement!==$('ein'))$('ein').value=f2(inn);
+ const pre=isB?BM.map(v=>[`${v} mm`,v]):t==='ey'?EY.map(e=>[`${e[0]} / ${e[1]} mm`,e[1],e[0]]):t==='rv'?RV.map(v=>[`${v} mm`,v]):t==='zp'?[3,5,8,10].map(v=>[`#${v}`,v]):t==='bd'?BK[S.bk][1].map(v=>[`${v} mm`,v]):t==='st'?SPN.map(v=>[`${v} / 3 cm`,v]):SN.map(v=>[`${v} mm`,v]);
+ const cv=t==='zp'?+S.zs:t==='bd'?+S.bw:t==='st'?+S.s3:d,std=x=>ZL.find(l=>l>=x)||Math.ceil(x);
+ $('tChips').innerHTML=pre.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join('');$('tChips').pre=pre;
+ const info=t==='zp'?[['Chain width',`≈ ${ZT[S.zs][0]} mm`],['Tape width',`≈ ${ZT[S.zs][1]} mm`],['Order length',`${std(S.zk==='inv'?+S.zo+2:+S.zo)} cm`],['Opening',`${f1(+S.zo)} cm`]]:t==='bd'?[['Width',`${f1(+S.bw)} mm`],['Casing to sew',`${f1(+S.bw+3)}–${f1(+S.bw+5)} mm`],...(S.bk==='cord'?[['Eyelet hole needed',`≥ ${f1(+S.bw+1)} mm`]]:S.bk==='el'?[['Elastic length','≈ 85–90% of body']]:[])]:t==='st'?[['Stitch length',`${f2(30/S.s3)} mm`],['Per cm',f1(S.s3/3)],['SPI (per inch)',f1(S.s3/3*2.54)]]:[['Diameter',`${f1(d)} mm`],...(isB?[['Ligne (supplier code)',`≈ ${Math.round(d/.635)}L`]]:[]),['Circumference',`${f1(Math.PI*d)} mm`],...(isB?[['Buttonhole length',`≈ ${f1(d+3)} mm`]]:[]),...(t==='ey'?[['Hole',`${f1(inn)} mm`],['Rim width',`${f1((d-inn)/2)} mm`],['Cord that fits','up to ≈ '+f1(inn-.5)+' mm']]:[])];
+ $('tInfo').innerHTML=info.map(([l,v])=>`<div><small>${l}</small><br><b>${v}</b></div>`).join('');
+ $('stage').innerHTML=drawT(t,cv,inn);
+ $('tNote').textContent=t==='zp'?(S.zk==='inv'?'Invisible zips: order 2–3 cm longer than the opening. Chain and tape widths vary by supplier.':'Regular zips: order the standard length closest above the opening. Chain and tape widths vary by supplier.'):t==='bd'?'Casing (channel) = band width + 3–5 mm so it turns freely.':t==='st'?'Typical per 3 cm: topstitch & denim 9–11, general wovens 12–14, shirts & fine fabrics 14–16.':t==='rv'?'Rivet and cap sizes vary by supplier; check their chart.':isB?'Buttonhole: diameter + about 3 mm for flat buttons; add the button thickness for domed or shank buttons.':t==='ey'?'Punch the fabric to about the inner hole size.':'';
+ $('run').innerHTML=pre.map((p,i)=>`<figure data-i="${i}" class="${Math.abs(p[1]-cv)<.05?'on':''}" style="cursor:pointer">${drawT(t,p[1],p[2]||inn)}<figcaption>${p[0]}</figcaption></figure>`).join('');
+ $('run').pre=pre;
+ const pm=ppm();$('ppm').value=pm;$('calSt').textContent=S.ppm?'Calibrated':'Not calibrated yet';$('calSt').style.color=S.ppm?'var(--mut)':'var(--r)';
+ const c=$('card');c.style.width=53.98*pm+'px';c.style.height=85.6*pm+'px';c.style.borderRadius=3.18*pm+'px';
+ c.innerHTML=`<svg width="${50*pm}" height="40" viewBox="0 0 ${50*pm} 40" style="overflow:visible">${Array.from({length:51},(_,i)=>`<line x1="${i*pm}" x2="${i*pm}" y1="20" y2="${i%10?(i%5?14:10):4}" stroke="var(--ink)" stroke-width="1"/>`).join('')}<line x1="0" x2="${50*pm}" y1="20" y2="20" stroke="var(--ink)" stroke-width="1.5"/>${[0,1,2,3,4,5].map(i=>`<text x="${i*10*pm}" y="36" font-size="12" text-anchor="middle" fill="var(--mut)">${i}</text>`).join('')}</svg><span style="position:absolute;bottom:10px;font-size:13px;color:var(--mut)">card outline · 5 cm line</span>`}
+$('tSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.tt=b.dataset.t;if(S.tt==='ey'){S.td=10;S.ti=5}else if(S.tt==='sn')S.td=12.5;else if(S.tt==='rv')S.td=9;else if(['zp','bd','st'].includes(S.tt)){}else if(!(S.td>0))S.td=15.2;save();tsz()};
+const pick=e=>{const b=e.target.closest('[data-i]'),pre=e.currentTarget.pre;if(!b||!pre)return;const p=pre[b.dataset.i];if(S.tt==='zp')S.zs=p[1];else if(S.tt==='bd')S.bw=p[1];else if(S.tt==='st')S.s3=p[1];else{S.td=p[1];if(p[2])S.ti=p[2]}save();tsz()};
+$('tChips').onclick=pick;$('run').onclick=pick;
+$('dm').addEventListener('input',()=>{const v=n($('dm').value);if(v>0){S.td=v;save();tsz()}});
+$('ein').addEventListener('input',()=>{const v=n($('ein').value);if(v>0&&v<S.td){S.ti=v;save();tsz()}});
+$('rim').addEventListener('input',()=>{const v=n($('rim').value);if(v>0){S.td=+S.ti+2*v;save();tsz()}});
+$('ppm').addEventListener('input',()=>{S.ppm=+$('ppm').value;save();tsz()});
+$('cal').addEventListener('click',e=>{const b=e.target.closest('[data-dd]');if(b){S.ppm=Math.round((ppm()+ +b.dataset.dd)*100)/100;save();tsz()}if(e.target.id==='calOk'){S.ppm=ppm();save();$('cal').open=false;tsz()}});
+$('cal').open=!S.ppm;
+
+function all(){theme();stBar();cref();bsheet();spec();flat();lrT();order();marker();rolls();calendar();dlog();cost();fref();cboard();clFib();care();tsz();gloss();$('inTog').setAttribute('aria-pressed',!!S.inch);$('inTog').textContent=S.inch?'Hide inches':'Show inches too';wch();convert(true);sizes();fabric();ease();seam();gradeIn();lens();skirt()}
+$('cm').addEventListener('input',()=>convert(true));$('inch').addEventListener('input',fromIn);$('den').addEventListener('change',()=>convert(false));
+document.addEventListener('input',e=>{const k=e.target.dataset?.k;if(k){S[k]=e.target.value;save()}const id=e.target.id;if(id==='find')sizes();if(['cu','cc','cs','cw','cp'].includes(id))fabric();if(['nw','nl','ss','st','sh'].includes(id))seam();if(['ht','arm','ins'].includes(id))lens();if(id==='gq')gloss();if(['kw','kh','kl','ratio'].includes(id))skirt()});
+document.addEventListener('change',e=>{const k=e.target.dataset?.k;if(k){S[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;save()}if(e.target.id==='gb')gradeOut()});
+const TABS=['convert','sizes','fabric','colour','pattern','proportions','terms','truesize','production'];
+function route(){const t=TABS.includes(location.hash.slice(1))?location.hash.slice(1):'convert';TABS.forEach(x=>$(x).hidden=x!==t);document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('href')==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));drawTape();skirt()}
+window.addEventListener('hashchange',route);
+all();trims();jumps();route();
+const ro=new ResizeObserver(()=>{drawTape();skirt()});ro.observe(document.body);
+}
+</script>
+</body>
+</html>
